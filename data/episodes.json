@@ -1,175 +1,5 @@
 [
   {
-    "date": "2026-10-26",
-    "tag": "ep-2026-10-26",
-    "title": "Beijing answers Treasury's outbound investment rule",
-    "summary": "A short Monday edition: China's Commerce Ministry responds to the COINS Act proposed rule, with the week's key dates ahead.",
-    "file": "fdi-daily-2026-10-26.mp3",
-    "bytes": 848304,
-    "duration_s": 141,
-    "published": "Mon, 26 Oct 2026 08:58:53 +0000",
-    "items": [
-      {
-        "headline": "China's Commerce Ministry condemns Treasury's COINS Act proposed rule",
-        "jurisdiction": "US",
-        "outcome": null,
-        "sources": [
-          "https://thehill.com/policy/international/6170202-china-opposes-us-tech-investment-rules/amp",
-          "https://www.bloomberg.com/news/articles/2026-10-22/us-proposes-curbs-on-investment-in-chinese-biotech-firms"
-        ]
-      },
-      {
-        "headline": "Officials discuss Irish compromise on Industrial Accelerator Act investment conditions, 26-27 October",
-        "jurisdiction": "EU",
-        "outcome": null,
-        "sources": [
-          "https://www.mlex.com/mlex/articles/2539360/ireland-suggests-exemptions-from-foreign-investment-conditions-under-draft-industry-rules"
-        ]
-      },
-      {
-        "headline": "FSR review of JD.com / Ceconomy: provisional deadline 4 November",
-        "jurisdiction": "EU",
-        "outcome": null,
-        "sources": [
-          "https://zavodsky.org/en/intelligence/enforcement/jd-com-ceconomy-fsr-100253/"
-        ]
-      },
-      {
-        "headline": "UK Supreme Court hears LetterOne NSI Act appeal on 10 November",
-        "jurisdiction": "UK",
-        "outcome": null,
-        "sources": [
-          "https://supremecourt.uk/cases/uksc-2026-0012"
-        ]
-      },
-      {
-        "headline": "China's rare earth export control suspension expires 10 November",
-        "jurisdiction": "CN",
-        "outcome": null,
-        "sources": [
-          "https://www.cirs-group.com/en/chemicals/china-temporarily-suspends-export-controls-on-key-raw-materials-including-rare-earths-lithium-batteries-and-diamond"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-10-28",
-    "tag": "ep-2026-10-28",
-    "title": "Finland's greenfield screening bill; watch list for JD.com and LetterOne",
-    "summary": "A short edition: Finland sends a new investment screening act with greenfield coverage to parliament, plus the dates to watch in the next fortnight.",
-    "file": "fdi-daily-2026-10-28.mp3",
-    "bytes": 833760,
-    "duration_s": 139,
-    "published": "Wed, 28 Oct 2026 06:00:46 +0000",
-    "items": [
-      {
-        "headline": "Finland's government submits new investment screening act with greenfield coverage",
-        "jurisdiction": "FI",
-        "outcome": null,
-        "sources": [
-          "https://www.hannessnellman.com/news-and-views/blog/finlands-fdi-reform-reaches-parliament-10-key-features-of-the-government-proposal/",
-          "https://www.dittmar.fi/news/finlands-proposed-expanded-fdi-regime-key-changes-and-takeaways/"
-        ]
-      },
-      {
-        "headline": "FSR review of JD.com / Ceconomy: provisional deadline 4 November",
-        "jurisdiction": "EU",
-        "outcome": null,
-        "sources": [
-          "https://zavodsky.org/en/intelligence/enforcement/jd-com-ceconomy-fsr-100253/"
-        ]
-      },
-      {
-        "headline": "UK Supreme Court hears LetterOne NSI Act appeal on 10 November",
-        "jurisdiction": "UK",
-        "outcome": null,
-        "sources": [
-          "https://supremecourt.uk/cases/uksc-2026-0012"
-        ]
-      },
-      {
-        "headline": "China's rare earth export control suspension expires 10 November",
-        "jurisdiction": "CN",
-        "outcome": null,
-        "sources": [
-          "https://www.cirs-group.com/en/chemicals/china-temporarily-suspends-export-controls-on-key-raw-materials-including-rare-earths-lithium-batteries-and-diamond"
-        ]
-      },
-      {
-        "headline": "China extends drone component export controls to all destinations from 18 November",
-        "jurisdiction": "CN",
-        "outcome": null,
-        "sources": [
-          "https://www.techtimes.com/articles/329240/20261020/china-sets-48-volt-threshold-drone-motor-licenses-global-buyers-face-nov-18-deadline.htm"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-10-29",
-    "tag": "ep-2026-10-29",
-    "title": "Mexico completes its national security screening reform",
-    "summary": "A quiet day: Mexico's Congress completes passage of a pre-closing national security review regime for foreign investment.",
-    "file": "fdi-daily-2026-10-29.mp3",
-    "bytes": 722016,
-    "duration_s": 120,
-    "published": "Thu, 29 Oct 2026 09:05:10 +0000",
-    "items": [
-      {
-        "headline": "Mexico's Congress completes passage of national security screening reform",
-        "jurisdiction": "MX",
-        "outcome": null,
-        "sources": [
-          "https://basham.com.mx/en/mexicos-congress-approves-new-national-security-screening-regime-for-foreign-investment/"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-10-30",
-    "tag": "ep-2026-10-30",
-    "title": "Germany's draft Investment Screening Act goes to consultation",
-    "summary": "A quiet day: Germany's draft Investment Screening Act enters consultation until 12 November, plus the November watch list.",
-    "file": "fdi-daily-2026-10-30.mp3",
-    "bytes": 1067472,
-    "duration_s": 178,
-    "published": "Fri, 30 Oct 2026 09:05:29 +0000",
-    "items": [
-      {
-        "headline": "Germany opens consultation on draft Investment Screening Act and Ordinance",
-        "jurisdiction": "DE",
-        "outcome": null,
-        "sources": [
-          "http://foreigninvestment.bakermckenzie.com/2026/10/27/germany-publishes-draft-standalone-investment-screening-act-and-ordinance/"
-        ]
-      },
-      {
-        "headline": "JD.com / Ceconomy FSR in-depth review deadline 4 November",
-        "jurisdiction": "EU",
-        "outcome": null,
-        "sources": [
-          "https://www.retail-insight-network.com/news/jd-com-eu-approval-ceconomy-deal/"
-        ]
-      },
-      {
-        "headline": "Supreme Court hears LetterOne NSI Act appeal on 10 November",
-        "jurisdiction": "UK",
-        "outcome": null,
-        "sources": [
-          "https://www.stephensonharwood.com/media/jkbe5enz/stephenson-harwood-nsia-annual-report-2025-2026.pdf"
-        ]
-      },
-      {
-        "headline": "China rare earth controls suspension expires 10 November",
-        "jurisdiction": "CN",
-        "outcome": null,
-        "sources": [
-          "https://www.mining.com/china-to-suspend-new-ree-export-controls-for-1-year"
-        ]
-      }
-    ]
-  },
-  {
     "date": "2026-11-03",
     "tag": "ep-2026-11-03",
     "title": "China's draft trade secrets sanctions tool; a busy week of deadlines",
@@ -925,6 +755,77 @@
         "outcome": null,
         "sources": [
           "https://home.treasury.gov/system/files/206/Fact-Sheet-FAQs-COINS-Act-NPRM.pdf"
+        ]
+      },
+      {
+        "headline": "Watch: EU projects of Union interest delegated regulation in force 7 December",
+        "jurisdiction": "EU",
+        "outcome": null,
+        "sources": [
+          "https://eulawlive.com/oj-commission-delegated-regulation-expanding-list-of-projects-covered-by-eu-foreign-investment-screening-cooperation/"
+        ]
+      },
+      {
+        "headline": "Watch: Vifo Act extension to six technologies from 1 January 2027",
+        "jurisdiction": "NL",
+        "outcome": null,
+        "sources": [
+          "https://www.jonesday.com/en/insights/2026/11/dutch-fdi-screening-expands-to-six-new-technologies-on-january-1-2027"
+        ]
+      },
+      {
+        "headline": "Watch: Japan's amended FEFTA rules take effect 4 January 2027",
+        "jurisdiction": "JP",
+        "outcome": null,
+        "sources": [
+          "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
+        ]
+      },
+      {
+        "headline": "Watch: BIS Affiliates Rule and China rare earth suspensions expire 10 January 2027",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027"
+        ]
+      },
+      {
+        "headline": "Watch: Polish TVN decision due around 12 January",
+        "jurisdiction": "PL",
+        "outcome": null,
+        "sources": [
+          "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "tag": "ep-2026-12-01",
+    "title": "Gumtree final order varied under the NSI Act; COINS comments close Monday",
+    "summary": "The Cabinet Office varies its National Security and Investment Act final order on 58.com's Gumtree takeover, plus the dates to watch from the 7th of December to mid-January.",
+    "file": "fdi-daily-2026-12-01.mp3",
+    "bytes": 948384,
+    "duration_s": 158,
+    "published": "Wed, 02 Dec 2026 00:14:59 +0000",
+    "items": [
+      {
+        "headline": "UK final order on 58.com's Gumtree takeover varied on 30 November",
+        "jurisdiction": "UK",
+        "outcome": "conditions",
+        "sources": [
+          "https://www.gov.uk/government/publications/acquisition-of-gumtreecom-limited-by-fe-international-limited-notices-of-final-order-and-variation",
+          "https://www.traverssmith.com/knowledge/knowledge-container/uk-national-security-and-investment-act-personal-data-in-the-spotlight-in-gumtree-deal/",
+          "https://www.mayerbrown.com/en/insights/publications/2026/10/from-classified-materials-to-classified-adverts-national-security-scrutiny-over-gumtrees-personal-data"
+        ]
+      },
+      {
+        "headline": "Watch: COINS Act proposed rule comments close 7 December; final rules due 13 March 2027",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://home.treasury.gov/system/files/206/Fact-Sheet-FAQs-COINS-Act-NPRM.pdf",
+          "https://www.pillsburylaw.com/en/news-and-insights/treasury-proposed-rule-implement-coins-act.html"
         ]
       },
       {

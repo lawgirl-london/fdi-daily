@@ -1,5 +1,25 @@
 [
   {
+    "story_key": "uk-nsia-final-order-gumtree-fe-international-58com",
+    "first_reported": "2026-12-01",
+    "updated": "2026-12-01",
+    "jurisdiction": "UK",
+    "headline": "UK final order on 58.com's Gumtree takeover varied on 30 November",
+    "acquirer": "58.com Incorporated (via FE International Limited)",
+    "acquirer_country": "CN",
+    "target": "Gumtree.com Limited",
+    "target_country": "UK",
+    "sector": "Online classifieds / personal data",
+    "authority": "Cabinet Office (Secretary of State, NSI Act 2021)",
+    "outcome": "conditions",
+    "detail": "Final order first published 7 Oct 2026 on a deal completed Sept 2024: concern over access to and control of UK user data; conditions include retaining data protections, a Data Security Committee and governance, operational and information security measures. Order varied 30 Nov 2026; nature of variation not disclosed.",
+    "sources": [
+      "https://www.gov.uk/government/publications/acquisition-of-gumtreecom-limited-by-fe-international-limited-notices-of-final-order-and-variation",
+      "https://www.traverssmith.com/knowledge/knowledge-container/uk-national-security-and-investment-act-personal-data-in-the-spotlight-in-gumtree-deal/",
+      "https://www.mayerbrown.com/en/insights/publications/2026/10/from-classified-materials-to-classified-adverts-national-security-scrutiny-over-gumtrees-personal-data"
+    ]
+  },
+  {
     "story_key": "uk-nsia-final-order-simcomm-hytera-ttg-rights",
     "first_reported": "2026-11-25",
     "updated": "2026-11-25",
