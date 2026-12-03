@@ -1,5 +1,25 @@
 [
   {
+    "story_key": "uk-nsia-final-order-ultra-cyber-airbus-defence",
+    "first_reported": "2026-12-03",
+    "updated": "2026-12-03",
+    "jurisdiction": "UK",
+    "headline": "UK final order on Airbus Defence's acquisition of Ultra Cyber",
+    "acquirer": "Airbus Defence Limited (Airbus group)",
+    "acquirer_country": "EU",
+    "target": "Ultra Cyber Limited",
+    "target_country": "UK",
+    "sector": "Cyber security / defence",
+    "authority": "Cabinet Office (Secretary of State, NSI Act 2021)",
+    "outcome": "conditions",
+    "detail": "Final order made under the NSI Act, notice published 2 Dec 2026; conditions and grounds not disclosed on the notice and order text not seen, so the content of the order is unconfirmed.",
+    "sources": [
+      "https://www.gov.uk/government/collections/notices-of-final-orders-under-the-national-security-and-investment-act-2021",
+      "https://www.gov.uk/government/publications/acquisition-of-ultra-cyber-limited-by-airbus-defence-limited",
+      "https://www.airbus.com/en/newsroom/press-releases/2026-03-airbus-continues-to-strengthen-sovereign-cyber-security-with-acquisition-of-ultra-cyber-ltd-in-the"
+    ]
+  },
+  {
     "story_key": "uk-nsia-final-order-gumtree-fe-international-58com",
     "first_reported": "2026-12-01",
     "updated": "2026-12-01",

@@ -869,5 +869,43 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "tag": "ep-2026-12-03",
+    "title": "UK final order on Airbus's Ultra Cyber deal; COINS comments close Monday",
+    "summary": "The Cabinet Office publishes a National Security and Investment Act final order on Airbus Defence's acquisition of Ultra Cyber, plus the dates to watch.",
+    "file": "fdi-daily-2026-12-03.mp3",
+    "bytes": 593712,
+    "duration_s": 99,
+    "published": "Thu, 03 Dec 2026 10:18:37 +0000",
+    "items": [
+      {
+        "headline": "UK final order on Airbus Defence's acquisition of Ultra Cyber",
+        "jurisdiction": "UK",
+        "outcome": "conditions",
+        "sources": [
+          "https://www.gov.uk/government/collections/notices-of-final-orders-under-the-national-security-and-investment-act-2021",
+          "https://www.gov.uk/government/publications/acquisition-of-ultra-cyber-limited-by-airbus-defence-limited",
+          "https://www.airbus.com/en/newsroom/press-releases/2026-03-airbus-continues-to-strengthen-sovereign-cyber-security-with-acquisition-of-ultra-cyber-ltd-in-the"
+        ]
+      },
+      {
+        "headline": "Watch: COINS Act proposed rule comments close 7 December; final rules due 13 March 2027",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://home.treasury.gov/system/files/206/Fact-Sheet-FAQs-COINS-Act-NPRM.pdf"
+        ]
+      },
+      {
+        "headline": "Watch: EU projects of Union interest delegated regulation in force 7 December",
+        "jurisdiction": "EU",
+        "outcome": null,
+        "sources": [
+          "https://eulawlive.com/oj-commission-delegated-regulation-expanding-list-of-projects-covered-by-eu-foreign-investment-screening-cooperation/"
+        ]
+      }
+    ]
   }
 ]

@@ -1737,5 +1737,49 @@
       "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-03",
+    "story_key": "uk-nsia-final-order-ultra-cyber-airbus-defence",
+    "headline": "UK final order on Airbus Defence's acquisition of Ultra Cyber",
+    "jurisdiction": "UK",
+    "what_was_said": "The Cabinet Office published on 2 Dec 2026 a notice that the Secretary of State has made an NSI Act final order on Airbus Defence Limited's acquisition of Ultra Cyber Limited; date of order, conditions and grounds not stated and order text not seen. Airbus announced the deal in March 2026, buying from Cobham Ultra (Advent), with closing expected in H2 2026 subject to approvals.",
+    "sources": [
+      "https://www.gov.uk/government/collections/notices-of-final-orders-under-the-national-security-and-investment-act-2021",
+      "https://www.gov.uk/government/publications/acquisition-of-ultra-cyber-limited-by-airbus-defence-limited",
+      "https://www.airbus.com/en/newsroom/press-releases/2026-03-airbus-continues-to-strengthen-sovereign-cyber-security-with-acquisition-of-ultra-cyber-ltd-in-the"
+    ],
+    "deal": {
+      "acquirer": "Airbus Defence Limited (Airbus group)",
+      "acquirer_country": "EU",
+      "target": "Ultra Cyber Limited",
+      "target_country": "UK",
+      "sector": "Cyber security / defence",
+      "authority": "Cabinet Office (Secretary of State, NSI Act 2021)",
+      "outcome": "conditions",
+      "detail": "Final order made under the NSI Act, notice published 2 Dec 2026; conditions and grounds not disclosed on the notice and order text not seen, so the content of the order is unconfirmed."
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "story_key": "us-coins-act-treasury-rules-deadline-2027-03-13",
+    "headline": "Watch: COINS Act proposed rule comments close 7 December; final rules due 13 March 2027",
+    "jurisdiction": "US",
+    "what_was_said": "Comments on Treasury's COINS Act proposed rule close on 7 December; final rules due by 13 March 2027.",
+    "sources": [
+      "https://home.treasury.gov/system/files/206/Fact-Sheet-FAQs-COINS-Act-NPRM.pdf"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-03",
+    "story_key": "eu-projects-of-union-interest-delegated-regulation-2026-2565",
+    "headline": "Watch: EU projects of Union interest delegated regulation in force 7 December",
+    "jurisdiction": "EU",
+    "what_was_said": "The delegated regulation updating the list of projects of Union interest for FDI screening enters into force on 7 December.",
+    "sources": [
+      "https://eulawlive.com/oj-commission-delegated-regulation-expanding-list-of-projects-covered-by-eu-foreign-investment-screening-cooperation/"
+    ],
+    "deal": null
   }
 ]
