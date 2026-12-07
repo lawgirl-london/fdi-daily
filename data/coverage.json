@@ -1781,5 +1781,49 @@
       "https://eulawlive.com/oj-commission-delegated-regulation-expanding-list-of-projects-covered-by-eu-foreign-investment-screening-cooperation/"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-07",
+    "story_key": "cn-ndrc-outbound-investment-measures-decree-49",
+    "headline": "China's NDRC Measures for the Administration of Outbound Investment take effect 1 December",
+    "jurisdiction": "CN",
+    "what_was_said": "NDRC measures implementing State Council Decree 837 took effect on 1 December 2026, replacing the 2017 rules, covering individual residents for the first time, requiring reports of foreign demands for technology, data or asset transfers, and allowing bans or restrictions on foreign investors imposing discriminatory measures.",
+    "sources": [
+      "https://asiatimes.com/2026/12/china-tightens-outbound-investment-rules-as-us-flags-seizure-risks/"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-07",
+    "story_key": "us-joint-advisory-china-six-decrees-investment-risk",
+    "headline": "US joint advisory warns of risks from six Chinese State Council decrees",
+    "jurisdiction": "US",
+    "what_was_said": "State, DHS and USTR issued a joint business advisory (reported dates 30 November to 3 December 2026) citing a significant deterioration in China's investment climate and listing six decrees including supply chain security, countering extraterritorial jurisdiction and outbound investment.",
+    "sources": [
+      "https://asiatimes.com/2026/12/china-tightens-outbound-investment-rules-as-us-flags-seizure-risks/"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-07",
+    "story_key": "it-golden-power-intesa-sanpaolo-mps-opas-no-exercise",
+    "headline": "Italy does not exercise golden power over Intesa Sanpaolo's offer for MPS",
+    "jurisdiction": "IT",
+    "what_was_said": "Palazzo Chigi decided on or about 4 December 2026 not to exercise special powers under Decree-Law 21/2012 over Intesa Sanpaolo's public exchange offer for Monte dei Paschi di Siena; Intesa says all authorisations are now obtained. No conditions reported.",
+    "sources": [
+      "https://canaledieci.it/2026/12/04/intesa-sp-palazzo-chigi-non-esercitera-golden-power-su-opas-per-mps/"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-07",
+    "story_key": "mt-fdi-screening-office-amendment-act-2026",
+    "headline": "Malta amends its FDI screening framework",
+    "jurisdiction": "MT",
+    "what_was_said": "The National Foreign Direct Investment Screening Office (Amendment) Act, 2026 places the Office inside the Malta Business Registry under an FDI Board, refocuses mandatory notification on national security or public order activities, covers later ownership and control changes, defines portfolio investment and widens information powers. Commencement date not confirmed.",
+    "sources": [
+      "https://papilioservices.com/malta-refines-its-fdi-screening-framework/"
+    ],
+    "deal": null
   }
 ]
