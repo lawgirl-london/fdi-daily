@@ -1825,5 +1825,72 @@
       "https://papilioservices.com/malta-refines-its-fdi-screening-framework/"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-09",
+    "story_key": "us-coins-act-treasury-rules-deadline-2027-03-13",
+    "headline": "COINS Act proposed rule comment period closed 7 December",
+    "jurisdiction": "US",
+    "what_was_said": "Comments on Treasury's COINS Act proposed rule closed 7 Dec 2026 (docket TREAS-DO-2026-0595); proposal adds Cuba, Iran, North Korea, Russia and Venezuela as countries of concern, plus biotech and wider AI; final rules due 13 March 2027; Part 850 applies until then.",
+    "sources": [
+      "https://www.kslaw.com/insights/articles/treasury-proposes-expanded-outbound-investment-rules-under-the-coins-act",
+      "https://home.treasury.gov/news/press-releases/sb0667"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-09",
+    "story_key": "eu-projects-of-union-interest-delegated-regulation-2026-2565",
+    "headline": "Delegated Regulation 2026/2565 in force 7 December",
+    "jurisdiction": "EU",
+    "what_was_said": "Delegated Regulation 2026/2565 amending the annex to Regulation 2019/452 entered into force 7 Dec 2026 per a policy tracker; new Regulation 2026/1386 applies from 17 Jan 2028.",
+    "sources": [
+      "https://digitalpolicyalert.org/change/22619-delegated-regulation-amending-annex-to-regulation-eu-2019452-establishing-framework-for-screening-of-foreign-direct-investments-into-union-20262565"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-09",
+    "story_key": "us-ndaa-fy2027-text-china-chips-vehicles-2026-12-08",
+    "headline": "House defence bill text carries China chip export provisions and Chinese vehicle ban",
+    "jurisdiction": "US",
+    "what_was_said": "Per Reuters (8 Dec 2026), HASC chair Mike Rogers released the 4,000-plus page NDAA text with chip export oversight, chip tracking, the MATCH Act on allied equipment controls, a reported 18-month Blackwell export ban to China, and a ban on Chinese vehicles until at least 2042; no mention of outbound investment or CFIUS.",
+    "sources": [
+      "https://investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-09",
+    "story_key": "pl-tvn-skydance-investment-control-review",
+    "headline": "Watch: Polish TVN decision possible in January",
+    "jurisdiction": "PL",
+    "what_was_said": "Watch list: Polish press reports a decision on Paramount Skydance's indirect TVN takeover possible in January, around 12 January.",
+    "sources": [
+      "https://notesfrompoland.com/2026/10/07/poland-to-review-paramount-takeover-of-tvn-through-acquisition-of-warner-bros/"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-09",
+    "story_key": "jp-fefta-amendments-implementing-rules",
+    "headline": "Watch: Japan's amended FEFTA rules take effect 4 January 2027",
+    "jurisdiction": "JP",
+    "what_was_said": "Watch list: amended FEFTA rules take effect 4 Jan 2027.",
+    "sources": [
+      "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-09",
+    "story_key": "us-bis-affiliates-rule-effective-2026-11-10",
+    "headline": "Watch: BIS Affiliates Rule and China rare earth suspensions expire 10 January 2027",
+    "jurisdiction": "US",
+    "what_was_said": "Watch list: BIS Affiliates Rule suspension and China rare earth suspensions expire 10 Jan 2027, per a law firm update.",
+    "sources": [
+      "https://www.dechert.com/knowledge/onpoint/2026/10/national-security-regulation---investment-risk--quarterly-update.html"
+    ],
+    "deal": null
   }
 ]

@@ -760,5 +760,66 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "tag": "ep-2026-12-09",
+    "title": "COINS comments close, US defence bill targets China chips",
+    "summary": "Comments closed on Treasury's COINS Act outbound rule, an EU FDI annex change entered into force, and the House defence bill text carries China chip and vehicle provisions.",
+    "file": "fdi-daily-2026-12-09.mp3",
+    "bytes": 1015488,
+    "duration_s": 169,
+    "published": "Wed, 09 Dec 2026 19:08:01 +0000",
+    "items": [
+      {
+        "headline": "COINS Act proposed rule comment period closed 7 December",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.kslaw.com/insights/articles/treasury-proposes-expanded-outbound-investment-rules-under-the-coins-act",
+          "https://home.treasury.gov/news/press-releases/sb0667"
+        ]
+      },
+      {
+        "headline": "Delegated Regulation 2026/2565 in force 7 December",
+        "jurisdiction": "EU",
+        "outcome": null,
+        "sources": [
+          "https://digitalpolicyalert.org/change/22619-delegated-regulation-amending-annex-to-regulation-eu-2019452-establishing-framework-for-screening-of-foreign-direct-investments-into-union-20262565"
+        ]
+      },
+      {
+        "headline": "House defence bill text carries China chip export provisions and Chinese vehicle ban",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309"
+        ]
+      },
+      {
+        "headline": "Watch: Polish TVN decision possible in January",
+        "jurisdiction": "PL",
+        "outcome": null,
+        "sources": [
+          "https://notesfrompoland.com/2026/10/07/poland-to-review-paramount-takeover-of-tvn-through-acquisition-of-warner-bros/"
+        ]
+      },
+      {
+        "headline": "Watch: Japan's amended FEFTA rules take effect 4 January 2027",
+        "jurisdiction": "JP",
+        "outcome": null,
+        "sources": [
+          "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
+        ]
+      },
+      {
+        "headline": "Watch: BIS Affiliates Rule and China rare earth suspensions expire 10 January 2027",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.dechert.com/knowledge/onpoint/2026/10/national-security-regulation---investment-risk--quarterly-update.html"
+        ]
+      }
+    ]
   }
 ]
