@@ -1892,5 +1892,62 @@
       "https://www.dechert.com/knowledge/onpoint/2026/10/national-security-regulation---investment-risk--quarterly-update.html"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-11",
+    "story_key": "eu-china-mid-october-trade-deadline",
+    "headline": "Commission presents DiversifyEU and ReadyEU package",
+    "jurisdiction": "EU",
+    "what_was_said": "On 9 Dec 2026 the Commission proposed DiversifyEU (800+ dependent products, tariff-rate quotas, levies, export restrictions, incentives) and ReadyEU, a coercion tool activated by implementing act unless a qualified majority objects, plus shorter trade-defence investigations, connected-vehicle access rules and, per Euronews, changes to the IP enforcement directive for FDI cases. Proposals need Council and Parliament approval.",
+    "sources": [
+      "https://euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package",
+      "https://www.euinsider.eu/news/eu-readyeu-kill-switch-diversifyeu-china-2026",
+      "https://www.globaltimes.cn/page/202612/1375978.shtml"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-11",
+    "story_key": "cn-reaction-eu-diversifyeu-readyeu-2026-12",
+    "headline": "Beijing and Chinese business groups criticise EU package",
+    "jurisdiction": "CN",
+    "what_was_said": "Per Global Times, MOFCOM said the package disrupts trade and investment and undermines fair competition; the China Chamber of Commerce to the EU voiced disappointment; the EU Chamber in China warned of counter-investigations and procurement exclusions.",
+    "sources": [
+      "https://www.globaltimes.cn/page/202612/1375978.shtml"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-11",
+    "story_key": "global-china-trade-surplus-2026-11",
+    "headline": "China's trade surplus reaches 1.16 trillion dollars in eleven months",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "Per EU Insider, China's trade surplus hit a record 1.16 trillion dollars in January to November 2026; November exports rose 30.2 per cent year on year.",
+    "sources": [
+      "https://www.euinsider.eu/news/eu-readyeu-kill-switch-diversifyeu-china-2026"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-11",
+    "story_key": "eu-parliament-inta-rapporteurs-diversifyeu-2026-12-14",
+    "headline": "Watch: Parliament trade committee to appoint rapporteurs on 14 December",
+    "jurisdiction": "EU",
+    "what_was_said": "Per EU Insider, the Parliament's trade committee is expected to appoint rapporteurs on the new files at an extraordinary meeting on 14 Dec 2026.",
+    "sources": [
+      "https://www.euinsider.eu/news/eu-readyeu-kill-switch-diversifyeu-china-2026"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-11",
+    "story_key": "jp-fefta-amendments-implementing-rules",
+    "headline": "Watch: Japan's amended FEFTA rules take effect 4 January 2027",
+    "jurisdiction": "JP",
+    "what_was_said": "Reminder: Japan's amended FEFTA rules take effect on 4 Jan 2027.",
+    "sources": [
+      "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
+    ],
+    "deal": null
   }
 ]

@@ -1,145 +1,5 @@
 [
   {
-    "date": "2026-11-09",
-    "tag": "ep-2026-11-09",
-    "title": "BIS extends Affiliates Rule suspension to January; SoftBank, ABB still talking",
-    "summary": "A quiet Monday: the US formally pushes back the BIS Affiliates Rule to the 10th of January, SoftBank confirms its notice from China's review office, and a busy week of deadlines begins.",
-    "file": "fdi-daily-2026-11-09.mp3",
-    "bytes": 1050336,
-    "duration_s": 175,
-    "published": "Mon, 09 Nov 2026 14:03:02 +0000",
-    "items": [
-      {
-        "headline": "BIS extends Affiliates Rule suspension to 10 January 2027",
-        "jurisdiction": "US",
-        "outcome": null,
-        "sources": [
-          "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027",
-          "https://sanctionsnews.bakermckenzie.com/bis-extends-suspension-of-the-affiliates-rule-through-january-10-2027/",
-          "https://public-inspection.federalregister.gov/2026-22793.pdf"
-        ]
-      },
-      {
-        "headline": "SoftBank confirms notice of Chinese prohibition of ABB Robotics acquisition in China",
-        "jurisdiction": "CN",
-        "outcome": "blocked",
-        "sources": [
-          "https://group.softbank/en/news/press/20261106"
-        ]
-      },
-      {
-        "headline": "Supreme Court hears LetterOne NSI Act appeal on 10 November",
-        "jurisdiction": "UK",
-        "outcome": null,
-        "sources": [
-          "https://supremecourt.uk/cases/uksc-2026-0012"
-        ]
-      },
-      {
-        "headline": "China rare earth controls suspension expires 10 November; no confirmed extension",
-        "jurisdiction": "CN",
-        "outcome": null,
-        "sources": [
-          "https://www.mining-technology.com/news/china-rare-earth-export-pause-nears-expiry-amid-persistent-supply-concentration/"
-        ]
-      },
-      {
-        "headline": "German draft Investment Screening Act consultation closes 12 November",
-        "jurisdiction": "DE",
-        "outcome": null,
-        "sources": [
-          "http://foreigninvestment.bakermckenzie.com/2026/10/27/germany-publishes-draft-standalone-investment-screening-act-and-ordinance/"
-        ]
-      },
-      {
-        "headline": "JD.com aims to close Ceconomy acquisition by 12 November",
-        "jurisdiction": "EU",
-        "outcome": null,
-        "sources": [
-          "https://technode.com/2026/11/04/jd-com-wins-conditional-eu-approval-for-2-5-billion-ceconomy-acquisition/"
-        ]
-      },
-      {
-        "headline": "Comments close 15 November on China's proposed technology export catalogue additions",
-        "jurisdiction": "CN",
-        "outcome": null,
-        "sources": [
-          "https://www.geopolitechs.org/p/china-imposes-temporary-export-registration"
-        ]
-      },
-      {
-        "headline": "China's drone component export controls extend to all destinations 18 November",
-        "jurisdiction": "CN",
-        "outcome": null,
-        "sources": [
-          "https://www.techtimes.com/articles/329240/20261020/china-sets-48-volt-threshold-drone-motor-licenses-global-buyers-face-nov-18-deadline.htm"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "tag": "ep-2026-11-10",
-    "title": "China extends rare earth pause to January",
-    "summary": "A short Tuesday briefing: Beijing extends the suspension of its October 2025 rare earth export controls to the 10th of January, plus the week's deadlines.",
-    "file": "fdi-daily-2026-11-10.mp3",
-    "bytes": 714096,
-    "duration_s": 119,
-    "published": "Tue, 10 Nov 2026 16:28:49 +0000",
-    "items": [
-      {
-        "headline": "China extends rare earth export control suspension to 10 January 2027",
-        "jurisdiction": "CN",
-        "outcome": null,
-        "sources": [
-          "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/09/china-extends-suspension-of-rare-earth-export-controls-until-january",
-          "https://www.investing.com/news/commodities-news/china-extends-suspension-of-new-rare-earth-controls-until-january-5010878",
-          "https://mlq.ai/news/china-extends-its-pause-on-the-october-2025-rare-earth-export-controls-to-jan-10/"
-        ]
-      },
-      {
-        "headline": "Trump expected to meet Xi at APEC in Shenzhen later this month",
-        "jurisdiction": "GLOBAL",
-        "outcome": null,
-        "sources": [
-          "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/09/china-extends-suspension-of-rare-earth-export-controls-until-january"
-        ]
-      },
-      {
-        "headline": "German draft Investment Screening Act consultation closes 12 November",
-        "jurisdiction": "DE",
-        "outcome": null,
-        "sources": [
-          "http://foreigninvestment.bakermckenzie.com/2026/10/27/germany-publishes-draft-standalone-investment-screening-act-and-ordinance/"
-        ]
-      },
-      {
-        "headline": "JD.com aims to close Ceconomy acquisition by 12 November",
-        "jurisdiction": "EU",
-        "outcome": null,
-        "sources": [
-          "https://technode.com/2026/11/04/jd-com-wins-conditional-eu-approval-for-2-5-billion-ceconomy-acquisition/"
-        ]
-      },
-      {
-        "headline": "Comments close 15 November on China's technology export catalogue additions",
-        "jurisdiction": "CN",
-        "outcome": null,
-        "sources": [
-          "https://www.geopolitechs.org/p/china-imposes-temporary-export-registration"
-        ]
-      },
-      {
-        "headline": "China's drone component export controls extend to all destinations 18 November",
-        "jurisdiction": "CN",
-        "outcome": null,
-        "sources": [
-          "https://www.techtimes.com/articles/329240/20261020/china-sets-48-volt-threshold-drone-motor-licenses-global-buyers-face-nov-18-deadline.htm"
-        ]
-      }
-    ]
-  },
-  {
     "date": "2026-11-12",
     "tag": "ep-2026-11-12",
     "title": "COINS Act comment deadline set for 7 December; LetterOne appeal heard",
@@ -818,6 +678,60 @@
         "outcome": null,
         "sources": [
           "https://www.dechert.com/knowledge/onpoint/2026/10/national-security-regulation---investment-risk--quarterly-update.html"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "tag": "ep-2026-12-11",
+    "title": "Brussels tables DiversifyEU and ReadyEU against China dependencies",
+    "summary": "A quiet day for screening decisions, dominated by the Commission's new trade-defence and diversification package and Beijing's sharp response.",
+    "file": "fdi-daily-2026-12-11.mp3",
+    "bytes": 1429920,
+    "duration_s": 238,
+    "published": "Fri, 11 Dec 2026 01:37:44 +0000",
+    "items": [
+      {
+        "headline": "Commission presents DiversifyEU and ReadyEU package",
+        "jurisdiction": "EU",
+        "outcome": null,
+        "sources": [
+          "https://euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package",
+          "https://www.euinsider.eu/news/eu-readyeu-kill-switch-diversifyeu-china-2026",
+          "https://www.globaltimes.cn/page/202612/1375978.shtml"
+        ]
+      },
+      {
+        "headline": "Beijing and Chinese business groups criticise EU package",
+        "jurisdiction": "CN",
+        "outcome": null,
+        "sources": [
+          "https://www.globaltimes.cn/page/202612/1375978.shtml"
+        ]
+      },
+      {
+        "headline": "China's trade surplus reaches 1.16 trillion dollars in eleven months",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.euinsider.eu/news/eu-readyeu-kill-switch-diversifyeu-china-2026"
+        ]
+      },
+      {
+        "headline": "Watch: Parliament trade committee to appoint rapporteurs on 14 December",
+        "jurisdiction": "EU",
+        "outcome": null,
+        "sources": [
+          "https://www.euinsider.eu/news/eu-readyeu-kill-switch-diversifyeu-china-2026"
+        ]
+      },
+      {
+        "headline": "Watch: Japan's amended FEFTA rules take effect 4 January 2027",
+        "jurisdiction": "JP",
+        "outcome": null,
+        "sources": [
+          "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
         ]
       }
     ]
