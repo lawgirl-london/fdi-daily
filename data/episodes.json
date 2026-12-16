@@ -697,5 +697,91 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "tag": "ep-2026-12-16",
+    "title": "UK final orders hit battery storage; FIRB delays Bain–Perpetual",
+    "summary": "Two new NSI Act final orders on UK battery storage acquisitions, an FIRB review extension in Australia, and G20 trade skirmishing.",
+    "file": "fdi-daily-2026-12-16.mp3",
+    "bytes": 1046592,
+    "duration_s": 174,
+    "published": "Wed, 16 Dec 2026 01:23:48 +0000",
+    "items": [
+      {
+        "headline": "UK final order on Equinox BESS Holdings 1's acquisition of Orrell Energy Storage",
+        "jurisdiction": "UK",
+        "outcome": "conditions",
+        "sources": [
+          "https://www.gov.uk/government/publications/acquisition-of-orrell-energy-storage-limited-by-equinox-bess-holdings-1-limited",
+          "https://www.gov.uk/government/collections/notices-of-final-orders-under-the-national-security-and-investment-act-2021"
+        ]
+      },
+      {
+        "headline": "UK final order on Cockenzie B HoldCo UK's acquisition of Cockenzie Storage B",
+        "jurisdiction": "UK",
+        "outcome": "conditions",
+        "sources": [
+          "https://www.gov.uk/government/publications/acquisition-of-cockenzie-storage-b-limited-by-cockenzie-b-holdco-uk-limited",
+          "https://www.gov.uk/government/collections/notices-of-final-orders-under-the-national-security-and-investment-act-2021"
+        ]
+      },
+      {
+        "headline": "FIRB extends review of Bain Capital's purchase of Perpetual Wealth Management",
+        "jurisdiction": "AU",
+        "outcome": "pending",
+        "sources": [
+          "https://gazewire.com/economy/capital-markets/perpetual-shares-slide-as-bain-wealth-sale-delayed-to-2027-by-regulator"
+        ]
+      },
+      {
+        "headline": "G20 in Doral: Xi and Trump split on tariffs ahead of truce talks",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.koreatimes.co.kr/world/20261215/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"
+        ]
+      },
+      {
+        "headline": "US and India announce trade deal at G20",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+        ]
+      },
+      {
+        "headline": "Watch: Council expected to adopt Industrial Accelerator Act mandate 16 December",
+        "jurisdiction": "EU",
+        "outcome": null,
+        "sources": [
+          "https://agenceurope.eu/en/bulletin/article/14003/12/industrial-accelerator-act-european-parliament-ready-to-negotiate-with-eu-council"
+        ]
+      },
+      {
+        "headline": "Watch: Polish TVN decision due around 12 January",
+        "jurisdiction": "PL",
+        "outcome": null,
+        "sources": [
+          "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
+        ]
+      },
+      {
+        "headline": "Watch: Japan's amended FEFTA rules take effect 4 January",
+        "jurisdiction": "JP",
+        "outcome": null,
+        "sources": [
+          "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
+        ]
+      },
+      {
+        "headline": "Watch: BIS Affiliates Rule and China rare earth suspensions expire 10 January",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027"
+        ]
+      }
+    ]
   }
 ]

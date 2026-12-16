@@ -1,5 +1,61 @@
 [
   {
+    "story_key": "uk-nsia-final-order-orrell-energy-storage-equinox-bess",
+    "first_reported": "2026-12-16",
+    "updated": "2026-12-16",
+    "jurisdiction": "UK",
+    "headline": "UK final order on Equinox BESS Holdings 1's acquisition of Orrell Energy Storage",
+    "acquirer": "Equinox BESS Holdings 1 Limited",
+    "acquirer_country": "not disclosed",
+    "target": "Orrell Energy Storage Limited",
+    "target_country": "UK",
+    "sector": "Energy / battery energy storage",
+    "authority": "Cabinet Office (Secretary of State, NSI Act 2021)",
+    "outcome": "conditions",
+    "detail": "Final order made under the NSI Act, notice published 15 Dec 2026; conditions and grounds not disclosed and order text not seen, so its content is unconfirmed.",
+    "sources": [
+      "https://www.gov.uk/government/publications/acquisition-of-orrell-energy-storage-limited-by-equinox-bess-holdings-1-limited",
+      "https://www.gov.uk/government/collections/notices-of-final-orders-under-the-national-security-and-investment-act-2021"
+    ]
+  },
+  {
+    "story_key": "uk-nsia-final-order-cockenzie-storage-b",
+    "first_reported": "2026-12-16",
+    "updated": "2026-12-16",
+    "jurisdiction": "UK",
+    "headline": "UK final order on Cockenzie B HoldCo UK's acquisition of Cockenzie Storage B",
+    "acquirer": "Cockenzie B HoldCo UK Limited",
+    "acquirer_country": "not disclosed",
+    "target": "Cockenzie Storage B Limited",
+    "target_country": "UK",
+    "sector": "Energy / battery energy storage",
+    "authority": "Cabinet Office (Secretary of State, NSI Act 2021)",
+    "outcome": "conditions",
+    "detail": "Final order made under the NSI Act, notice published 15 Dec 2026; conditions and grounds not disclosed and order text not seen, so its content is unconfirmed.",
+    "sources": [
+      "https://www.gov.uk/government/publications/acquisition-of-cockenzie-storage-b-limited-by-cockenzie-b-holdco-uk-limited",
+      "https://www.gov.uk/government/collections/notices-of-final-orders-under-the-national-security-and-investment-act-2021"
+    ]
+  },
+  {
+    "story_key": "au-firb-bain-capital-perpetual-wealth-management",
+    "first_reported": "2026-12-16",
+    "updated": "2026-12-16",
+    "jurisdiction": "AU",
+    "headline": "FIRB extends review of Bain Capital's purchase of Perpetual Wealth Management",
+    "acquirer": "Bain Capital Private Equity",
+    "acquirer_country": "US",
+    "target": "Perpetual Limited – Wealth Management division",
+    "target_country": "AU",
+    "sector": "Wealth management / financial services",
+    "authority": "Foreign Investment Review Board (Australia)",
+    "outcome": "pending",
+    "detail": "FIRB requested more time; completion pushed to Q1 2027; reasons not disclosed.",
+    "sources": [
+      "https://gazewire.com/economy/capital-markets/perpetual-shares-slide-as-bain-wealth-sale-delayed-to-2027-by-regulator"
+    ]
+  },
+  {
     "story_key": "uk-nsia-final-order-ultra-cyber-airbus-defence",
     "first_reported": "2026-12-03",
     "updated": "2026-12-03",

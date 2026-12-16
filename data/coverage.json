@@ -1972,5 +1972,133 @@
       "https://agenceurope.eu/en/bulletin/article/14003/12/industrial-accelerator-act-european-parliament-ready-to-negotiate-with-eu-council"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-16",
+    "story_key": "uk-nsia-final-order-orrell-energy-storage-equinox-bess",
+    "headline": "UK final order on Equinox BESS Holdings 1's acquisition of Orrell Energy Storage",
+    "jurisdiction": "UK",
+    "what_was_said": "The Cabinet Office published on 15 Dec 2026 a notice that the Secretary of State has made an NSI Act final order on the 100 per cent acquisition of Orrell Energy Storage Limited by Equinox BESS Holdings 1 Limited. Grounds, conditions and acquirer nationality not stated; order text not seen.",
+    "sources": [
+      "https://www.gov.uk/government/publications/acquisition-of-orrell-energy-storage-limited-by-equinox-bess-holdings-1-limited",
+      "https://www.gov.uk/government/collections/notices-of-final-orders-under-the-national-security-and-investment-act-2021"
+    ],
+    "deal": {
+      "acquirer": "Equinox BESS Holdings 1 Limited",
+      "acquirer_country": "not disclosed",
+      "target": "Orrell Energy Storage Limited",
+      "target_country": "UK",
+      "sector": "Energy / battery energy storage",
+      "authority": "Cabinet Office (Secretary of State, NSI Act 2021)",
+      "outcome": "conditions",
+      "detail": "Final order made under the NSI Act, notice published 15 Dec 2026; conditions and grounds not disclosed and order text not seen, so its content is unconfirmed."
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "story_key": "uk-nsia-final-order-cockenzie-storage-b",
+    "headline": "UK final order on Cockenzie B HoldCo UK's acquisition of Cockenzie Storage B",
+    "jurisdiction": "UK",
+    "what_was_said": "The Cabinet Office published on 15 Dec 2026 a notice that the Secretary of State has made an NSI Act final order on the 100 per cent acquisition of Cockenzie Storage B Limited by Cockenzie B HoldCo UK Limited. Grounds, conditions and acquirer nationality not stated; order text not seen.",
+    "sources": [
+      "https://www.gov.uk/government/publications/acquisition-of-cockenzie-storage-b-limited-by-cockenzie-b-holdco-uk-limited",
+      "https://www.gov.uk/government/collections/notices-of-final-orders-under-the-national-security-and-investment-act-2021"
+    ],
+    "deal": {
+      "acquirer": "Cockenzie B HoldCo UK Limited",
+      "acquirer_country": "not disclosed",
+      "target": "Cockenzie Storage B Limited",
+      "target_country": "UK",
+      "sector": "Energy / battery energy storage",
+      "authority": "Cabinet Office (Secretary of State, NSI Act 2021)",
+      "outcome": "conditions",
+      "detail": "Final order made under the NSI Act, notice published 15 Dec 2026; conditions and grounds not disclosed and order text not seen, so its content is unconfirmed."
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "story_key": "au-firb-bain-capital-perpetual-wealth-management",
+    "headline": "FIRB extends review of Bain Capital's purchase of Perpetual Wealth Management",
+    "jurisdiction": "AU",
+    "what_was_said": "Perpetual said FIRB has asked for more time on Bain Capital's proposed purchase of its Wealth Management division, pushing completion from late 2026 to Q1 2027. Legal separation took effect 30 Nov 2026; settlement depends on FIRB clearance. No reasons given.",
+    "sources": [
+      "https://gazewire.com/economy/capital-markets/perpetual-shares-slide-as-bain-wealth-sale-delayed-to-2027-by-regulator"
+    ],
+    "deal": {
+      "acquirer": "Bain Capital Private Equity",
+      "acquirer_country": "US",
+      "target": "Perpetual Limited – Wealth Management division",
+      "target_country": "AU",
+      "sector": "Wealth management / financial services",
+      "authority": "Foreign Investment Review Board (Australia)",
+      "outcome": "pending",
+      "detail": "FIRB requested more time; completion pushed to Q1 2027; reasons not disclosed."
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "story_key": "global-g20-doral-trump-xi-tariffs-2026-12",
+    "headline": "G20 in Doral: Xi and Trump split on tariffs ahead of truce talks",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "Xi urged cooperation over new restrictions; Trump said when you build in the US there is no tariff. Leaders were due to discuss extending the truce expiring 10 Jan 2027; no readout seen.",
+    "sources": [
+      "https://www.koreatimes.co.kr/world/20261215/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-16",
+    "story_key": "global-us-india-trade-deal-g20-2026-12-14",
+    "headline": "US and India announce trade deal at G20",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "Per Al Jazeera, India to buy goods worth 500 billion dollars over five years including energy, aircraft and data centre equipment; analysts say detail is missing.",
+    "sources": [
+      "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-16",
+    "story_key": "eu-council-mandate-industrial-accelerator-act-2026-12-16",
+    "headline": "Watch: Council expected to adopt Industrial Accelerator Act mandate 16 December",
+    "jurisdiction": "EU",
+    "what_was_said": "Council mandate expected today; not confirmed in searches.",
+    "sources": [
+      "https://agenceurope.eu/en/bulletin/article/14003/12/industrial-accelerator-act-european-parliament-ready-to-negotiate-with-eu-council"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-16",
+    "story_key": "pl-tvn-skydance-investment-control-review",
+    "headline": "Watch: Polish TVN decision due around 12 January",
+    "jurisdiction": "PL",
+    "what_was_said": "Decision on Skydance's indirect TVN takeover due around 12 Jan 2027.",
+    "sources": [
+      "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-16",
+    "story_key": "jp-fefta-amendments-implementing-rules",
+    "headline": "Watch: Japan's amended FEFTA rules take effect 4 January",
+    "jurisdiction": "JP",
+    "what_was_said": "Amended FEFTA rules take effect 4 Jan 2027.",
+    "sources": [
+      "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-16",
+    "story_key": "us-bis-affiliates-rule-effective-2026-11-10",
+    "headline": "Watch: BIS Affiliates Rule and China rare earth suspensions expire 10 January",
+    "jurisdiction": "US",
+    "what_was_said": "Both suspensions run to 10 Jan 2027.",
+    "sources": [
+      "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027"
+    ],
+    "deal": null
   }
 ]
