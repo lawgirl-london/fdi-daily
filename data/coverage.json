@@ -2100,5 +2100,25 @@
       "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-17",
+    "story_key": "ca-ica-china-union-holdings-argentum-arizaro",
+    "headline": "Canada reportedly recommends against China Union Holdings' purchase of Arizaro lithium project",
+    "jurisdiction": "CA",
+    "what_was_said": "According to MLT Aikins, on 15 December 2026 Lithium Chile announced the Canadian government is recommending against the sale of its Arizaro project (via Argentum Lithium) to China Union Holdings, after a Part IV.1 Investment Canada Act review opened in July 2026; stated concern is critical minerals supply; single source, provisional.",
+    "sources": [
+      "https://www.mltaikins.com/insights/canadian-government-leaves-coal-in-lithium-chiles-stocking-again/"
+    ],
+    "deal": {
+      "acquirer": "China Union Holdings",
+      "acquirer_country": "CN",
+      "target": "Argentum Lithium S.A. (Arizaro lithium project; linked to Lithium Chile Inc.)",
+      "target_country": "AR",
+      "sector": "Critical minerals / lithium",
+      "authority": "Government of Canada (Investment Canada Act, Part IV.1 national security review)",
+      "outcome": "pending",
+      "detail": "Per Lithium Chile (15 Dec 2026, via MLT Aikins), government recommends against the sale on critical-minerals supply grounds; no formal order or next steps reported; Lithium Chile disputes jurisdiction."
+    }
   }
 ]

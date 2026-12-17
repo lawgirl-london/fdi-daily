@@ -1,5 +1,24 @@
 [
   {
+    "story_key": "ca-ica-china-union-holdings-argentum-arizaro",
+    "first_reported": "2026-10-02",
+    "updated": "2026-12-17",
+    "jurisdiction": "CA",
+    "headline": "Canada reportedly recommends against China Union Holdings' purchase of Arizaro lithium project",
+    "acquirer": "China Union Holdings",
+    "acquirer_country": "CN",
+    "target": "Argentum Lithium S.A. (Arizaro lithium project; linked to Lithium Chile Inc.)",
+    "target_country": "AR",
+    "sector": "Critical minerals / lithium",
+    "authority": "Government of Canada (Investment Canada Act, Part IV.1 national security review)",
+    "outcome": "pending",
+    "detail": "Per Lithium Chile (15 Dec 2026, via MLT Aikins), government recommends against the sale on critical-minerals supply grounds; no formal order or next steps reported; Lithium Chile disputes jurisdiction.",
+    "sources": [
+      "https://www.theglobeandmail.com/investing/markets/markets-news/TheNewswire.com/4855644/government-of-canada-advises-formal-review-of-arizaro-transaction/",
+      "https://www.mltaikins.com/insights/canadian-government-leaves-coal-in-lithium-chiles-stocking-again/"
+    ]
+  },
+  {
     "story_key": "uk-nsia-final-order-orrell-energy-storage-equinox-bess",
     "first_reported": "2026-12-16",
     "updated": "2026-12-16",
@@ -270,24 +289,6 @@
     "detail": "National security agreement: use restricted to specified crypto mining operations; limits on certain advanced computing hardware; government oversight of improvements and equipment changes; ongoing compliance framework.",
     "sources": [
       "https://www.tipranks.com/news/company-announcements/bitfufu-wins-cfius-clearance-for-oklahoma-bitcoin-mining-acquisition-under-security-agreement"
-    ]
-  },
-  {
-    "story_key": "ca-ica-china-union-holdings-argentum-arizaro",
-    "first_reported": "2026-10-02",
-    "updated": "2026-10-02",
-    "jurisdiction": "CA",
-    "headline": "Canada orders formal ICA review of China Union Holdings' Arizaro lithium deal",
-    "acquirer": "China Union Holdings Ltd.",
-    "acquirer_country": "CN",
-    "target": "Argentum Lithium S.A. (Arizaro lithium project; linked to Lithium Chile Inc.)",
-    "target_country": "AR",
-    "sector": "Critical minerals – lithium",
-    "authority": "Innovation, Science and Economic Development Canada (Investment Canada Act)",
-    "outcome": "pending",
-    "detail": "Formal review ordered under section 25 of the Investment Canada Act; grounds not disclosed; acquirer reviewing the order.",
-    "sources": [
-      "https://www.theglobeandmail.com/investing/markets/markets-news/TheNewswire.com/4855644/government-of-canada-advises-formal-review-of-arizaro-transaction/"
     ]
   }
 ]
