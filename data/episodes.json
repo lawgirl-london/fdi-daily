@@ -732,5 +732,59 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "tag": "ep-2026-12-18",
+    "title": "Trump and Xi agree to cooperate on chips at the G20; a quiet day for screening decisions",
+    "summary": "A short Friday briefing: the outcome of the Trump–Xi dinner at the G20 in Florida, with no new screening decisions, and the dates to watch into mid-January.",
+    "file": "fdi-daily-2026-12-18.mp3",
+    "bytes": 833040,
+    "duration_s": 139,
+    "published": "Fri, 18 Dec 2026 11:28:30 +0000",
+    "items": [
+      {
+        "headline": "Trump–Xi dinner at the G20: chip cooperation, no announced truce extension",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://brusselssignal.eu/2026/12/trump-and-xi-agree-to-cooperate-on-chips-after-g20-summit-in-florida/",
+          "https://www.koreajoongangdaily.com/world/trump-and-xi-keep-up-the-vip-treatment-but-actual-agreements-remain-scarce/13025550",
+          "https://nationthailand.com/business/trade/40074708"
+        ]
+      },
+      {
+        "headline": "Watch: Council Industrial Accelerator Act mandate unconfirmed",
+        "jurisdiction": "EU",
+        "outcome": null,
+        "sources": [
+          "https://agenceurope.eu/en/bulletin/article/14003/12/industrial-accelerator-act-european-parliament-ready-to-negotiate-with-eu-council"
+        ]
+      },
+      {
+        "headline": "Watch: Japan's amended FEFTA rules take effect 4 January",
+        "jurisdiction": "JP",
+        "outcome": null,
+        "sources": [
+          "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
+        ]
+      },
+      {
+        "headline": "Watch: BIS Affiliates Rule and China rare earth suspensions expire 10 January",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027"
+        ]
+      },
+      {
+        "headline": "Watch: Polish TVN decision due around 12 January",
+        "jurisdiction": "PL",
+        "outcome": null,
+        "sources": [
+          "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
+        ]
+      }
+    ]
   }
 ]

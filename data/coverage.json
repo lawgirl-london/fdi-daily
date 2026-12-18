@@ -2120,5 +2120,62 @@
       "outcome": "pending",
       "detail": "Per Lithium Chile (15 Dec 2026, via MLT Aikins), government recommends against the sale on critical-minerals supply grounds; no formal order or next steps reported; Lithium Chile disputes jurisdiction."
     }
+  },
+  {
+    "date": "2026-12-18",
+    "story_key": "global-g20-doral-trump-xi-tariffs-2026-12",
+    "headline": "Trump–Xi dinner at the G20: chip cooperation, no announced truce extension",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "After a roughly two-and-a-half-hour dinner on 15 December, Xinhua via Brussels Signal said the leaders agreed to cooperate on semiconductors; Beijing says Washington signalled more chip exports, unconfirmed by the White House. No extension of the truce expiring 10 January was announced, though Greer saw no reason not to extend; G20 adopted the Doral Declaration without Brazil.",
+    "sources": [
+      "https://brusselssignal.eu/2026/12/trump-and-xi-agree-to-cooperate-on-chips-after-g20-summit-in-florida/",
+      "https://www.koreajoongangdaily.com/world/trump-and-xi-keep-up-the-vip-treatment-but-actual-agreements-remain-scarce/13025550",
+      "https://nationthailand.com/business/trade/40074708"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-18",
+    "story_key": "eu-council-mandate-industrial-accelerator-act-2026-12-16",
+    "headline": "Watch: Council Industrial Accelerator Act mandate unconfirmed",
+    "jurisdiction": "EU",
+    "what_was_said": "Council mandate was expected on 16 December; adoption could not be confirmed.",
+    "sources": [
+      "https://agenceurope.eu/en/bulletin/article/14003/12/industrial-accelerator-act-european-parliament-ready-to-negotiate-with-eu-council"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-18",
+    "story_key": "jp-fefta-amendments-implementing-rules",
+    "headline": "Watch: Japan's amended FEFTA rules take effect 4 January",
+    "jurisdiction": "JP",
+    "what_was_said": "Amended FEFTA rules take effect 4 January 2027.",
+    "sources": [
+      "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-18",
+    "story_key": "us-bis-affiliates-rule-effective-2026-11-10",
+    "headline": "Watch: BIS Affiliates Rule and China rare earth suspensions expire 10 January",
+    "jurisdiction": "US",
+    "what_was_said": "Both suspensions expire on 10 January 2027.",
+    "sources": [
+      "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-18",
+    "story_key": "pl-tvn-skydance-investment-control-review",
+    "headline": "Watch: Polish TVN decision due around 12 January",
+    "jurisdiction": "PL",
+    "what_was_said": "Ministry of State Assets decision on Skydance's indirect TVN takeover due around 12 January 2027.",
+    "sources": [
+      "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
+    ],
+    "deal": null
   }
 ]
