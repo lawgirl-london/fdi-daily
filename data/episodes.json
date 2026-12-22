@@ -637,5 +637,86 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "tag": "ep-2026-12-22",
+    "title": "Spain extends screening of EU investors; Congress passes chip export control bill",
+    "summary": "Spain extends its screening of EU and EFTA investors to the end of 2027, Congress sends the Export Controls Modernization Act to the President, and the Industrial Accelerator Act passes to Lithuania without a Council mandate.",
+    "file": "fdi-daily-2026-12-22.mp3",
+    "bytes": 1438416,
+    "duration_s": 240,
+    "published": "Tue, 22 Dec 2026 12:53:50 +0000",
+    "items": [
+      {
+        "headline": "Spain extends screening of EU and EFTA investors to end-2027",
+        "jurisdiction": "ES",
+        "outcome": null,
+        "sources": [
+          "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/211226-rueda-prensa-ministros.aspx",
+          "https://www.democrata.es/en/economy/the-boe-extends-until-the-end-of-2027-the-control-of-foreign-investments-in-spain/"
+        ]
+      },
+      {
+        "headline": "Senate fails to advance FY2027 NDAA",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://news.antiwar.com/2026/12/20/senate-passes-fisa-section-702-extension-fails-to-advance-ndaa/",
+          "https://www.executivegov.com/articles/senate-fy27-ndaa-vote-democratic-congress-shift"
+        ]
+      },
+      {
+        "headline": "Congress passes Export Controls Modernization Act",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+          "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm"
+        ]
+      },
+      {
+        "headline": "China's Commerce Ministry warns of countermeasures over chip bill",
+        "jurisdiction": "CN",
+        "outcome": null,
+        "sources": [
+          "https://www.globaltimes.cn/page/202612/1376690.shtml"
+        ]
+      },
+      {
+        "headline": "Connected Vehicle Security Act sent to President",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/"
+        ]
+      },
+      {
+        "headline": "Coreper fails to agree Industrial Accelerator Act mandate; file passes to Lithuania",
+        "jurisdiction": "EU",
+        "outcome": null,
+        "sources": [
+          "https://agenceurope.eu/en/bulletin/article/14008/10/car-co2-emissions-without-agreement-file-passes-to-incoming-lithuanian-presidency-of-eu-council",
+          "https://en.ilsole24ore.com/art/no-agreement-on-car-emissions-made-in-europe-to-go-ahead-in-2027-AJd4DBtC"
+        ]
+      },
+      {
+        "headline": "China condemns US sanctions on firms trading with Cuba",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://news.cgtn.com/news/2026-12-21/China-opposes-US-sanctions-on-Chinese-firm-over-Cuba-trade-1T3utiucfao/p.html"
+        ]
+      },
+      {
+        "headline": "China's legged robot export controls take effect 29 December",
+        "jurisdiction": "CN",
+        "outcome": null,
+        "sources": [
+          "https://technode.com/2026/12/01/china-introduces-export-controls-on-certain-robots-and-related-technology/",
+          "https://aiera.blog/china-legged-robot-export-controls-december-29/"
+        ]
+      }
+    ]
   }
 ]

@@ -2233,5 +2233,98 @@
       "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-22",
+    "story_key": "es-fdi-transitional-regime-eu-efta-extension-2027",
+    "headline": "Spain extends screening of EU and EFTA investors to end-2027",
+    "jurisdiction": "ES",
+    "what_was_said": "A royal decree-law approved 21 Dec 2026 and published 22 Dec, in force 23 Dec, extends the transitional regime for EU/EFTA investors to 31 Dec 2027: listed companies and unlisted deals over EUR 500m, 10 per cent or control in strategic sectors; 745 operations processed since 2021, 31 under this regime.",
+    "sources": [
+      "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/211226-rueda-prensa-ministros.aspx",
+      "https://www.democrata.es/en/economy/the-boe-extends-until-the-end-of-2027-the-control-of-foreign-investments-in-spain/"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-22",
+    "story_key": "us-ndaa-fy2027-text-china-chips-vehicles-2026-12-08",
+    "headline": "Senate fails to advance FY2027 NDAA",
+    "jurisdiction": "US",
+    "what_was_said": "On 20 Dec 2026 the Senate voted 56-42, short of the 60 needed, to advance the FY2027 NDAA; chip controls moved separately.",
+    "sources": [
+      "https://news.antiwar.com/2026/12/20/senate-passes-fisa-section-702-extension-fails-to-advance-ndaa/",
+      "https://www.executivegov.com/articles/senate-fy27-ndaa-vote-democratic-congress-shift"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-22",
+    "story_key": "us-export-controls-modernization-act-s6088",
+    "headline": "Congress passes Export Controls Modernization Act",
+    "jurisdiction": "US",
+    "what_was_said": "S. 6088 passed the Senate unanimously on 20 Dec and the House 331-0 on 21 Dec: licence denial for restricted chips to countries of concern, presumption of denial for some transfers, no general licences, remote access licensing, equipment alignment, higher penalties. Awaits the President; signature unclear.",
+    "sources": [
+      "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-22",
+    "story_key": "cn-reaction-us-export-controls-modernization-act",
+    "headline": "China's Commerce Ministry warns of countermeasures over chip bill",
+    "jurisdiction": "CN",
+    "what_was_said": "On 22 Dec 2026 MOFCOM said the Act overstretches the concept of national security and warned of countermeasures if the US continues.",
+    "sources": [
+      "https://www.globaltimes.cn/page/202612/1376690.shtml"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-22",
+    "story_key": "us-connected-vehicle-security-act-2026",
+    "headline": "Connected Vehicle Security Act sent to President",
+    "jurisdiction": "US",
+    "what_was_said": "Cleared Congress on 17 Dec 2026; bars Chinese-controlled automakers until at least 2042, with a Chinese ownership ceiling of under 25 per cent through 2029.",
+    "sources": [
+      "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-22",
+    "story_key": "eu-council-mandate-industrial-accelerator-act-2026-12-16",
+    "headline": "Coreper fails to agree Industrial Accelerator Act mandate; file passes to Lithuania",
+    "jurisdiction": "EU",
+    "what_was_said": "On 21 Dec 2026 Coreper reached no agreement; disputes include Made in Europe scope for automotive components, including Japan and South Korea; the file passes to the Lithuanian Presidency.",
+    "sources": [
+      "https://agenceurope.eu/en/bulletin/article/14008/10/car-co2-emissions-without-agreement-file-passes-to-incoming-lithuanian-presidency-of-eu-council",
+      "https://en.ilsole24ore.com/art/no-agreement-on-car-emissions-made-in-europe-to-go-ahead-in-2027-AJd4DBtC"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-22",
+    "story_key": "global-us-cuba-trade-sanctions-china-response-2026-12",
+    "headline": "China condemns US sanctions on firms trading with Cuba",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "On 21 Dec 2026 China's Foreign Ministry condemned new US sanctions on companies trading with Cuba, including a Chinese firm, as illegal unilateral sanctions.",
+    "sources": [
+      "https://news.cgtn.com/news/2026-12-21/China-opposes-US-sanctions-on-Chinese-firm-over-Cuba-trade-1T3utiucfao/p.html"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-22",
+    "story_key": "cn-legged-robot-export-controls-announcement-63",
+    "headline": "China's legged robot export controls take effect 29 December",
+    "jurisdiction": "CN",
+    "what_was_said": "Watch list: MOFCOM and Customs measures announced 30 Nov 2026 require licences from 29 Dec for certain legged robots, components, software and technologies.",
+    "sources": [
+      "https://technode.com/2026/12/01/china-introduces-export-controls-on-certain-robots-and-related-technology/",
+      "https://aiera.blog/china-legged-robot-export-controls-december-29/"
+    ],
+    "deal": null
   }
 ]
