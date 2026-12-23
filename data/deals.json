@@ -2,20 +2,23 @@
   {
     "story_key": "ca-ica-china-union-holdings-argentum-arizaro",
     "first_reported": "2026-10-02",
-    "updated": "2026-12-17",
+    "updated": "2026-12-23",
     "jurisdiction": "CA",
-    "headline": "Canada reportedly recommends against China Union Holdings' purchase of Arizaro lithium project",
+    "headline": "Arizaro lithium sale to China Union terminated after Canada refuses approval",
     "acquirer": "China Union Holdings",
     "acquirer_country": "CN",
-    "target": "Argentum Lithium S.A. (Arizaro lithium project; linked to Lithium Chile Inc.)",
+    "target": "Argentum Lithium S.A. (Arizaro lithium project; subsidiary of Lithium Chile Inc.)",
     "target_country": "AR",
     "sector": "Critical minerals / lithium",
-    "authority": "Government of Canada (Investment Canada Act, Part IV.1 national security review)",
-    "outcome": "pending",
-    "detail": "Per Lithium Chile (15 Dec 2026, via MLT Aikins), government recommends against the sale on critical-minerals supply grounds; no formal order or next steps reported; Lithium Chile disputes jurisdiction.",
+    "authority": "Government of Canada (Investment Canada Act national security review; FIRES)",
+    "outcome": "blocked",
+    "detail": "Per Lithium Chile, approval refused (advised 14 Dec 2026); parties terminated the agreements effective 21 Dec 2026 and the deposit is returned. Reasons not published; no government notice found.",
     "sources": [
       "https://www.theglobeandmail.com/investing/markets/markets-news/TheNewswire.com/4855644/government-of-canada-advises-formal-review-of-arizaro-transaction/",
-      "https://www.mltaikins.com/insights/canadian-government-leaves-coal-in-lithium-chiles-stocking-again/"
+      "https://www.mltaikins.com/insights/canadian-government-leaves-coal-in-lithium-chiles-stocking-again/",
+      "https://thenewswire.com/press-releases/1Av7F4gPy-lithium-chile-announces-termination-of-proposed-arizaro-sale-transaction.html",
+      "https://stockhouse.com/news/press-releases/2026/12/15/lithium-chile-announces-results-of-review-by-the-foreign-investment-and-economic",
+      "https://www.riotimesonline.com/canada-rejects-china-argentina-lithium-arizaro/"
     ]
   },
   {

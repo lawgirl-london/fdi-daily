@@ -718,5 +718,74 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "tag": "ep-2026-12-23",
+    "title": "Canada refusal ends Arizaro lithium sale; Hungary's FDI reform stalls",
+    "summary": "China Union's Arizaro purchase is formally terminated after Ottawa refused approval, Hungary proposes extending its current screening regime instead of narrowing it, and President Trump holds back on the chip export control bill.",
+    "file": "fdi-daily-2026-12-23.mp3",
+    "bytes": 1451376,
+    "duration_s": 242,
+    "published": "Wed, 23 Dec 2026 12:32:19 +0000",
+    "items": [
+      {
+        "headline": "Arizaro lithium sale to China Union terminated after Canada refuses approval",
+        "jurisdiction": "CA",
+        "outcome": "blocked",
+        "sources": [
+          "https://thenewswire.com/press-releases/1Av7F4gPy-lithium-chile-announces-termination-of-proposed-arizaro-sale-transaction.html",
+          "https://stockhouse.com/news/press-releases/2026/12/15/lithium-chile-announces-results-of-review-by-the-foreign-investment-and-economic",
+          "https://www.riotimesonline.com/canada-rejects-china-argentina-lithium-arizaro/"
+        ]
+      },
+      {
+        "headline": "Hungary's bill would extend current FDI regime to 30 April 2027 instead of narrowing it",
+        "jurisdiction": "HU",
+        "outcome": null,
+        "sources": [
+          "https://www.lexology.com/library/detail.aspx?g=33162e9b-1cbf-4e4c-9c30-85696d4645b6",
+          "https://www.concurrences.com/en/bulletin/news-issues/december-2026-i/the-hungarian-government-proposes-extending-its-special-foreign-investment",
+          "https://jogiforum.hu/hirek/2026/12/09/aprilis-vegeig-marad-a-koronavirus-jarvany-alatt-bevezetett-magyar-befektetes-ellenorzesi-rezsim/"
+        ]
+      },
+      {
+        "headline": "Commission clears Alba's acquisition of Aluminium Dunkerque under the FSR",
+        "jurisdiction": "EU",
+        "outcome": null,
+        "sources": [
+          "https://edgeconsultancykw.com/alba-aluminium-dunkerque-eu-foreign-subsidies-regulation-clearance/",
+          "https://www.investegate.co.uk/announcement/rns/aluminium-bahrain-b-s-c---albh/disclosure-of-material-information/9938875",
+          "https://www.mlex.com/mlex/mergers-acquisitions/articles/2570314"
+        ]
+      },
+      {
+        "headline": "Trump non-committal on signing chip export control bill; allies object",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+          "https://www.washingtontimes.com/news/2026/dec/22/japan-eu-condemn-extraterritorial-effort-us-control-chip-exports/",
+          "https://clashreport.com/world/articles/eu-and-netherlands-oppose-u-s-chip-tool-bill-as-japan-voices-concern-evotmo895qc"
+        ]
+      },
+      {
+        "headline": "US imposes 100 per cent Section 232 tariff on anthracite coal",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states"
+        ]
+      },
+      {
+        "headline": "Kushner reportedly links Ukraine security guarantees to Europe-Russia arrangements",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://justsecurity.org/180354/early-edition-december-22-2026",
+          "https://24tv.ua/geopolitics/en/security-guarantees-for-ukraine-kushner-sets-condition-for-europe_n3230736"
+        ]
+      }
+    ]
   }
 ]
