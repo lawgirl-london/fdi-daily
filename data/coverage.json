@@ -2410,5 +2410,55 @@
       "https://24tv.ua/geopolitics/en/security-guarantees-for-ukraine-kushner-sets-condition-for-europe_n3230736"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-24",
+    "story_key": "us-doe-bulk-power-equipment-proposed-rule-eo-14421",
+    "headline": "US Energy Department proposes review regime for foreign-made grid equipment transactions",
+    "jurisdiction": "US",
+    "what_was_said": "On 23 Dec 2026 DOE announced a proposed rule implementing EO 14421: case-by-case review of transactions after 26 Aug 2026, no advance filing, prohibition or licence with mitigation where there is a covered foreign entity tie and undue or unacceptable risk, ordinarily 120-day decisions, civil penalties up to twice transaction value. Federal Register publication expected 29 Dec with 60-day comment period; details from secondary accounts.",
+    "sources": [
+      "https://edgeconsultancykw.com/us-energy-department-proposed-rule-foreign-grid-equipment-reviews/",
+      "https://www.investing.com/news/commodities-news/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid-5103082",
+      "https://mgrid.org/2026/12/24/doe-proposes-a-rule-to-block-risky-foreign-grid-equipment-with-penalties-of-up-to-twice-the-deals-value/"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-24",
+    "story_key": "us-export-controls-modernization-act-s6088",
+    "headline": "Trump warns chip export bill risks trade war; veto window runs to early January",
+    "jurisdiction": "US",
+    "what_was_said": "Trump told the WSJ by text on 23 Dec that only Blackwell and future elite chips should be protected and warned of a large-scale trade war; no veto. Per TechTimes the ten-day window closes 2 or 4 January depending on the unconfirmed presentment date; Congress ends 3 January; pocket veto possibility disputed.",
+    "sources": [
+      "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-24",
+    "story_key": "global-g20-doral-trump-xi-tariffs-2026-12",
+    "headline": "US and China extend trade truce to 10 July 2027",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "Bessent and Greer announced on 23 Dec a six-month extension of the Busan arrangement to 10 July 2027, confirmed by MOFCOM on 24 Dec. No implementing notices yet, so the BIS Affiliates Rule suspension and China's October 2025 rare earth control suspension still run to 10 January 2027 on their face.",
+    "sources": [
+      "https://www.gpb.org/news/2026/12/24/us-and-china-agree-extend-their-trade-truce-for-6-months",
+      "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
+      "https://www.stocktitan.net/articles/us-china-trade-truce-extended-july-10-2027"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-24",
+    "story_key": "cn-rare-earth-controls-suspension-expiry-2026-11-10",
+    "headline": "China reportedly weighs broader rare earth curbs over US chip bill",
+    "jurisdiction": "CN",
+    "what_was_said": "Per Reuters (23 Dec), Beijing is weighing broader rare earth export curbs, possibly a ban, and controls on foreign-made chipmaking equipment containing Chinese rare earths; no decision established. China's Foreign Ministry warned the bill would seriously undermine relations and raised countermeasures.",
+    "sources": [
+      "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
+      "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
+      "https://www.gpb.org/news/2026/12/24/us-and-china-agree-extend-their-trade-truce-for-6-months"
+    ],
+    "deal": null
   }
 ]
