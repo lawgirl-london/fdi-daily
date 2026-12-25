@@ -2460,5 +2460,73 @@
       "https://www.gpb.org/news/2026/12/24/us-and-china-agree-extend-their-trade-truce-for-6-months"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-25",
+    "story_key": "jp-fefta-amendments-implementing-rules",
+    "headline": "Japan updates list classifying listed companies for FEFTA prior notification",
+    "jurisdiction": "JP",
+    "what_was_said": "On 23 Dec 2026 the Ministry of Finance published the eighth update of its list classifying listed companies (non-designated; designated non-core; core sectors or Designated Technologies) for prior notification. Its page says the amendments take effect on 4 Jan 2027 and become fully applicable on 3 Feb 2027.",
+    "sources": [
+      "https://www.mof.go.jp/english/policy/international_policy/fdi/Related_Guidance_and_Documents/20261210112724.html"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-25",
+    "story_key": "us-export-controls-modernization-act-s6088",
+    "headline": "Trump says he will sign the Export Controls Modernization Act",
+    "jurisdiction": "US",
+    "what_was_said": "On 24 Dec 2026 Trump said he would sign the bill despite reservations; no signature reported. Al Jazeera puts the approve-or-veto deadline at 1 January, against earlier reports of 2 or 4 January.",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+      "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-25",
+    "story_key": "cn-reaction-us-export-controls-modernization-act",
+    "headline": "China warns of countermeasures as Trump pledges to sign chip bill",
+    "jurisdiction": "CN",
+    "what_was_said": "On 24 Dec 2026 China's Foreign Ministry urged the US to stop politicising and weaponising economic and technology issues and warned of resolute countermeasures; per SCMP, MOFCOM urged the US not to implement the bill.",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+      "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-25",
+    "story_key": "it-golden-power-mare-group-proser-no-exercise",
+    "headline": "Italy does not exercise golden power over Mare Group's purchase of 51 per cent of Proser",
+    "jurisdiction": "IT",
+    "what_was_said": "Mare Group disclosed on 24 Dec 2026 that the government will not exercise special powers over its acquisition of 51 per cent of Proser (aerospace and defence), the coordination group finding no threat of serious harm; closing moved from 31 Dec 2026 to 31 Jan 2027 for organisational reasons.",
+    "sources": [
+      "https://teleborsa.ansa.it/notiziario/finanza/mare-group-ok-golden-power-allacquisizione-di-proser/"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-25",
+    "story_key": "global-china-mofcom-us-wto-compliance-report-2026",
+    "headline": "China issues 2026 report on US WTO compliance",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "China's Commerce Ministry issued its 2026 report on US compliance with WTO obligations.",
+    "sources": [
+      "https://www.fxstreet.com/news/china-commerce-ministry-issues-report-on-us-compliance-with-wto-obligations-in-2026-202612240122"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-25",
+    "story_key": "global-russia-ukraine-us-talks-timetable-2026-12",
+    "headline": "Russia says no timetable agreed for new Ukraine talks",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "Deputy Foreign Minister Ryabkov said there is no agreed timetable for a new round of US-Russia-Ukraine talks.",
+    "sources": [
+      "https://uk.lapresse.it/world-en/2026/12/25/ukraine-moscow-no-agreement-on-dates-for-a-new-round-of-talks-with-kyiv/"
+    ],
+    "deal": null
   }
 ]

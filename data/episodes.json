@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "tag": "ep-2026-11-24",
-    "title": "Hungary plans to narrow FDI screening; a quiet day for decisions",
-    "summary": "A short episode: Hungary's draft bill to shrink its FDI regime from the 1st of January 2027, plus a watch list of the coming deadlines.",
-    "file": "fdi-daily-2026-11-24.mp3",
-    "bytes": 984096,
-    "duration_s": 164,
-    "published": "Tue, 24 Nov 2026 16:00:31 +0000",
-    "items": [
-      {
-        "headline": "Hungary drafts a narrower FDI screening regime from 1 January 2027",
-        "jurisdiction": "HU",
-        "outcome": null,
-        "sources": [
-          "https://www.bakermckenzie.com/en/insight/publications/2026/11/hungary-government-proposes-narrower-fdi-screening"
-        ]
-      },
-      {
-        "headline": "Watch: COINS Act proposed rule comments close 7 December",
-        "jurisdiction": "US",
-        "outcome": null,
-        "sources": [
-          "https://home.treasury.gov/system/files/206/Fact-Sheet-FAQs-COINS-Act-NPRM.pdf"
-        ]
-      },
-      {
-        "headline": "Watch: EU projects of Union interest delegated regulation in force 7 December",
-        "jurisdiction": "EU",
-        "outcome": null,
-        "sources": [
-          "https://eulawlive.com/oj-commission-delegated-regulation-expanding-list-of-projects-covered-by-eu-foreign-investment-screening-cooperation/"
-        ]
-      },
-      {
-        "headline": "Watch: Vifo Act extension to six technologies from 1 January 2027",
-        "jurisdiction": "NL",
-        "outcome": null,
-        "sources": [
-          "https://www.jonesday.com/en/insights/2026/11/dutch-fdi-screening-expands-to-six-new-technologies-on-january-1-2027"
-        ]
-      },
-      {
-        "headline": "Watch: BIS Affiliates Rule and China rare earth suspensions expire 10 January 2027",
-        "jurisdiction": "US",
-        "outcome": null,
-        "sources": [
-          "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027"
-        ]
-      },
-      {
-        "headline": "Watch: Polish TVN decision due about 12 January",
-        "jurisdiction": "PL",
-        "outcome": null,
-        "sources": [
-          "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
-        ]
-      }
-    ]
-  },
-  {
     "date": "2026-11-25",
     "tag": "ep-2026-11-25",
     "title": "UK final order on Hytera-linked radio technology rights; watch list",
@@ -834,6 +774,68 @@
           "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
           "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
           "https://www.gpb.org/news/2026/12/24/us-and-china-agree-extend-their-trade-truce-for-6-months"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "tag": "ep-2026-12-25",
+    "title": "Japan updates its FEFTA screening list; Trump says he will sign chip export bill",
+    "summary": "A short Christmas Day briefing: Japan's updated classification of listed companies for prior notification, President Trump's pledge to sign the Export Controls Modernization Act, and an Italian golden power clearance in aerospace and defence.",
+    "file": "fdi-daily-2026-12-25.mp3",
+    "bytes": 1045440,
+    "duration_s": 174,
+    "published": "Fri, 25 Dec 2026 12:24:26 +0000",
+    "items": [
+      {
+        "headline": "Japan updates list classifying listed companies for FEFTA prior notification",
+        "jurisdiction": "JP",
+        "outcome": null,
+        "sources": [
+          "https://www.mof.go.jp/english/policy/international_policy/fdi/Related_Guidance_and_Documents/20261210112724.html"
+        ]
+      },
+      {
+        "headline": "Trump says he will sign the Export Controls Modernization Act",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+          "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        ]
+      },
+      {
+        "headline": "China warns of countermeasures as Trump pledges to sign chip bill",
+        "jurisdiction": "CN",
+        "outcome": null,
+        "sources": [
+          "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+          "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
+        ]
+      },
+      {
+        "headline": "Italy does not exercise golden power over Mare Group's purchase of 51 per cent of Proser",
+        "jurisdiction": "IT",
+        "outcome": null,
+        "sources": [
+          "https://teleborsa.ansa.it/notiziario/finanza/mare-group-ok-golden-power-allacquisizione-di-proser/"
+        ]
+      },
+      {
+        "headline": "China issues 2026 report on US WTO compliance",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.fxstreet.com/news/china-commerce-ministry-issues-report-on-us-compliance-with-wto-obligations-in-2026-202612240122"
+        ]
+      },
+      {
+        "headline": "Russia says no timetable agreed for new Ukraine talks",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://uk.lapresse.it/world-en/2026/12/25/ukraine-moscow-no-agreement-on-dates-for-a-new-round-of-talks-with-kyiv/"
         ]
       }
     ]
