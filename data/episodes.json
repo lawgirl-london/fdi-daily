@@ -1,74 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "tag": "ep-2026-11-25",
-    "title": "UK final order on Hytera-linked radio technology rights; watch list",
-    "summary": "The UK Cabinet Office publishes a National Security and Investment Act final order covering Simcomm and Hytera's acquisition of rights from TTG Global Solutions, plus the dates to watch.",
-    "file": "fdi-daily-2026-11-25.mp3",
-    "bytes": 727200,
-    "duration_s": 121,
-    "published": "Wed, 25 Nov 2026 18:41:43 +0000",
-    "items": [
-      {
-        "headline": "UK final order on Simcomm and Hytera UK acquisition of TTG Global Solutions DMR rights",
-        "jurisdiction": "UK",
-        "outcome": "conditions",
-        "sources": [
-          "https://www.gov.uk/government/collections/notices-of-final-orders-under-the-national-security-and-investment-act-2021",
-          "https://www.gov.uk/government/publications/acquisition-by-simcomm-science-technology-co-limited-and-hytera-communications-uk-corporation-limited-of-rights-related-to-ttg-global-solutions-limite"
-        ]
-      },
-      {
-        "headline": "Watch: COINS Act proposed rule comments close 7 December; final rules due 13 March 2027",
-        "jurisdiction": "US",
-        "outcome": null,
-        "sources": [
-          "https://home.treasury.gov/system/files/206/Fact-Sheet-FAQs-COINS-Act-NPRM.pdf"
-        ]
-      },
-      {
-        "headline": "Watch: EU projects of Union interest delegated regulation in force 7 December",
-        "jurisdiction": "EU",
-        "outcome": null,
-        "sources": [
-          "https://eulawlive.com/oj-commission-delegated-regulation-expanding-list-of-projects-covered-by-eu-foreign-investment-screening-cooperation/"
-        ]
-      },
-      {
-        "headline": "Watch: Vifo Act extension to six technologies from 1 January 2027",
-        "jurisdiction": "NL",
-        "outcome": null,
-        "sources": [
-          "https://www.jonesday.com/en/insights/2026/11/dutch-fdi-screening-expands-to-six-new-technologies-on-january-1-2027"
-        ]
-      },
-      {
-        "headline": "Watch: Japan's amended FEFTA rules take effect 4 January 2027",
-        "jurisdiction": "JP",
-        "outcome": null,
-        "sources": [
-          "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
-        ]
-      },
-      {
-        "headline": "Watch: BIS Affiliates Rule and China rare earth suspensions expire 10 January 2027",
-        "jurisdiction": "US",
-        "outcome": null,
-        "sources": [
-          "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027"
-        ]
-      },
-      {
-        "headline": "Watch: Polish TVN decision due around 12 January",
-        "jurisdiction": "PL",
-        "outcome": null,
-        "sources": [
-          "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
-        ]
-      }
-    ]
-  },
-  {
     "date": "2026-12-01",
     "tag": "ep-2026-12-01",
     "title": "Gumtree final order varied under the NSI Act; COINS comments close Monday",
@@ -836,6 +767,77 @@
         "outcome": null,
         "sources": [
           "https://uk.lapresse.it/world-en/2026/12/25/ukraine-moscow-no-agreement-on-dates-for-a-new-round-of-talks-with-kyiv/"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "tag": "ep-2026-12-28",
+    "title": "Trump to let chip export bill become law unsigned; Hungary's screening extension advances",
+    "summary": "President Trump now says he will neither sign the Export Controls Modernization Act nor block it, and a Hungarian tracker shows the bill linked to extending FDI screening awaiting promulgation.",
+    "file": "fdi-daily-2026-12-28.mp3",
+    "bytes": 1115136,
+    "duration_s": 186,
+    "published": "Mon, 28 Dec 2026 14:34:35 +0000",
+    "items": [
+      {
+        "headline": "Trump will not sign chip export control bill but will let it become law",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+          "https://businesstoday.in/world/story/trump-refuses-to-sign-china-chip-export-control-bill-but-will-let-it-become-law-without-veto-575815-2026-12-28"
+        ]
+      },
+      {
+        "headline": "MOFCOM vows resolute countermeasures over Export Controls Modernization Act",
+        "jurisdiction": "CN",
+        "outcome": null,
+        "sources": [
+          "https://www.globaltimes.cn/page/202612/1376901.shtml"
+        ]
+      },
+      {
+        "headline": "Hungarian bill T/1123 sent for presidential signature, awaiting promulgation",
+        "jurisdiction": "HU",
+        "outcome": null,
+        "sources": [
+          "https://torvenyfigyelo.hu/torvenyjavaslatok.php",
+          "https://www.lexology.com/library/detail.aspx?g=33162e9b-1cbf-4e4c-9c30-85696d4645b6"
+        ]
+      },
+      {
+        "headline": "China concludes enforcement operation east of Taiwan; US objects",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870225"
+        ]
+      },
+      {
+        "headline": "Russia strikes Kyiv after Christmas truce expires",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870153"
+        ]
+      },
+      {
+        "headline": "Japan and NATO reportedly weigh defence procurement agreement",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://en.sedaily.com/world/2026/12/27/nikkei-japan-nato-weigh-first-defense-procurement-pact"
+        ]
+      },
+      {
+        "headline": "Watch: China's NPC Standing Committee takes up draft AI law",
+        "jurisdiction": "CN",
+        "outcome": null,
+        "sources": [
+          "http://www.china.org.cn/2026-12/22/content_118823229.shtml",
+          "https://thebostonreport.com/2026/12/25/china-npc-standing-committee-ai-law-december-2026/"
         ]
       }
     ]

@@ -2528,5 +2528,85 @@
       "https://uk.lapresse.it/world-en/2026/12/25/ukraine-moscow-no-agreement-on-dates-for-a-new-round-of-talks-with-kyiv/"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-28",
+    "story_key": "us-export-controls-modernization-act-s6088",
+    "headline": "Trump will not sign chip export control bill but will let it become law",
+    "jurisdiction": "US",
+    "what_was_said": "On 27 Dec 2026 Trump reversed his pledge to sign, saying he will not sign the Export Controls Modernization Act but will allow it to move forward, so it is set to become law unsigned. He called it misguided and unnecessary, harmful to China relations and farmers, and said existing authority suffices.",
+    "sources": [
+      "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "https://businesstoday.in/world/story/trump-refuses-to-sign-china-chip-export-control-bill-but-will-let-it-become-law-without-veto-575815-2026-12-28"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-28",
+    "story_key": "cn-reaction-us-export-controls-modernization-act",
+    "headline": "MOFCOM vows resolute countermeasures over Export Controls Modernization Act",
+    "jurisdiction": "CN",
+    "what_was_said": "On 25 Dec 2026 MOFCOM, responding to Trump's earlier pledge to sign, vowed resolute countermeasures, warned of major disruption to industrial and supply chains and said the US would bear full responsibility.",
+    "sources": [
+      "https://www.globaltimes.cn/page/202612/1376901.shtml"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-28",
+    "story_key": "hu-fdi-screening-draft-bill-narrowing-2027",
+    "headline": "Hungarian bill T/1123 sent for presidential signature, awaiting promulgation",
+    "jurisdiction": "HU",
+    "what_was_said": "A legislation tracker shows bill T/1123 sent to the President for signature on 23 Dec 2026 and awaiting promulgation. Adopted text not seen, survival of the extension to 30 April 2027 unconfirmed, no gazette publication found; without enactment the special regime lapses after 31 Dec 2026.",
+    "sources": [
+      "https://torvenyfigyelo.hu/torvenyjavaslatok.php",
+      "https://www.lexology.com/library/detail.aspx?g=33162e9b-1cbf-4e4c-9c30-85696d4645b6"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-28",
+    "story_key": "global-china-maritime-operation-east-of-taiwan-2026-12",
+    "headline": "China concludes enforcement operation east of Taiwan; US objects",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "China's Transport Ministry said on 26 Dec that the operation had concluded; Xinhua reported vessel checks and some boardings; on 27 Dec the State Department opposed the operations as intentionally coercive and destabilising.",
+    "sources": [
+      "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870225"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-28",
+    "story_key": "global-russia-strikes-kyiv-after-christmas-truce-2026-12",
+    "headline": "Russia strikes Kyiv after Christmas truce expires",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "Russia fired ballistic missiles at Kyiv overnight into 27 Dec after a 48-hour truce expired; further two-day truces are scheduled around New Year and Orthodox Christmas.",
+    "sources": [
+      "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870153"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-28",
+    "story_key": "global-japan-nato-defence-procurement-agreement",
+    "headline": "Japan and NATO reportedly weigh defence procurement agreement",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "According to Nikkei as reported by Seoul Economic Daily on 27 Dec, Japan and NATO are considering their first defence industry cooperation treaty; Tokyo has yet to decide whether to negotiate.",
+    "sources": [
+      "https://en.sedaily.com/world/2026/12/27/nikkei-japan-nato-weigh-first-defense-procurement-pact"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-28",
+    "story_key": "cn-npcsc-draft-artificial-intelligence-law-2026-12",
+    "headline": "Watch: China's NPC Standing Committee takes up draft AI law",
+    "jurisdiction": "CN",
+    "what_was_said": "Watch list: the Standing Committee meets 28 to 31 Dec 2026 with a draft artificial intelligence law on the agenda, not expected to pass at this session.",
+    "sources": [
+      "http://www.china.org.cn/2026-12/22/content_118823229.shtml",
+      "https://thebostonreport.com/2026/12/25/china-npc-standing-committee-ai-law-december-2026/"
+    ],
+    "deal": null
   }
 ]
