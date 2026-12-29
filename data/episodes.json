@@ -841,5 +841,64 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "tag": "ep-2026-12-29",
+    "title": "Singapore charges Megaspeed over Nvidia servers; US strikes Havana",
+    "summary": "A short Tuesday briefing: Singapore charges Megaspeed in its Nvidia chip server investigation, the US strikes Havana's port, and three changes due around the 1st of January.",
+    "file": "fdi-daily-2026-12-29.mp3",
+    "bytes": 1397808,
+    "duration_s": 233,
+    "published": "Tue, 29 Dec 2026 13:45:02 +0000",
+    "items": [
+      {
+        "headline": "Singapore charges Megaspeed over Nvidia chip servers",
+        "jurisdiction": "SG",
+        "outcome": null,
+        "sources": [
+          "https://www.dawn.com/news/2054503",
+          "https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/",
+          "https://thedeepdive.ca/megaspeed-hit-with-first-criminal-charges-in-singapore-case-adjourned-to-february/"
+        ]
+      },
+      {
+        "headline": "US strikes Havana port; Cuba breaks diplomatic relations",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+          "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+          "https://www.france24.com/en/live-news/20261229-chinese-foreign-minister-hails-historic-year-in-us-ties",
+          "https://globetv.app/news/world-news-24-hours-december-29-2026"
+        ]
+      },
+      {
+        "headline": "Trump calls Taiwan part of China; Act expected to become law 1 January",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+          "https://www.france24.com/en/live-news/20261229-chinese-foreign-minister-hails-historic-year-in-us-ties",
+          "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        ]
+      },
+      {
+        "headline": "Watch: Arizona foreign adversary equipment notification duty from 1 January",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.azleg.gov/legtext/57leg/2R/laws/0240.htm"
+        ]
+      },
+      {
+        "headline": "Watch: Australia's 30-day target for low-risk FIRB applications from 1 January",
+        "jurisdiction": "AU",
+        "outcome": null,
+        "sources": [
+          "https://www.linklaters.com/insights/blogs/foreigninvestmentlinks/2026/june/australia-firb-reforms"
+        ]
+      }
+    ]
   }
 ]

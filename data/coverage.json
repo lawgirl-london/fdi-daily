@@ -2608,5 +2608,67 @@
       "https://thebostonreport.com/2026/12/25/china-npc-standing-committee-ai-law-december-2026/"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-29",
+    "story_key": "sg-megaspeed-nvidia-servers-criminal-charges",
+    "headline": "Singapore charges Megaspeed over Nvidia chip servers",
+    "jurisdiction": "SG",
+    "what_was_said": "On 28 Dec 2026 Singapore charged Megaspeed International with two money-laundering law counts alleging conspiracy with Aperia to transfer 576 Nvidia-chip servers (about US$162m) sold to Superhi; adjourned to 22 Feb 2027. Superhi and two Aperia companies were charged earlier; Megaspeed was blacklisted by US Commerce in November.",
+    "sources": [
+      "https://www.dawn.com/news/2054503",
+      "https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/",
+      "https://thedeepdive.ca/megaspeed-hit-with-first-criminal-charges-in-singapore-case-adjourned-to-february/"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-29",
+    "story_key": "global-us-strike-cuba-havana-port-2026-12",
+    "headline": "US strikes Havana port; Cuba breaks diplomatic relations",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "On 28 Dec 2026 the US struck a military facility and naval shipyard in Havana's port; Cuba denied offensive weapons, broke ties and sought a UN Security Council meeting; the UN Secretary-General, China and France called it unlawful, the UK expressed concern; Cuban airspace closed to commercial flights; China's Wang Yi condemned the use of force while calling 2026 historic for US ties.",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+      "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "https://www.france24.com/en/live-news/20261229-chinese-foreign-minister-hails-historic-year-in-us-ties",
+      "https://globetv.app/news/world-news-24-hours-december-29-2026"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-29",
+    "story_key": "us-export-controls-modernization-act-s6088",
+    "headline": "Trump calls Taiwan part of China; Act expected to become law 1 January",
+    "jurisdiction": "US",
+    "what_was_said": "Trump's post explaining why he would not sign the Act referred to Taiwan as part of China, which Taiwan rejected. Watch list: press reports expect the Act to become law unsigned on 1 Jan 2027.",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+      "https://www.france24.com/en/live-news/20261229-chinese-foreign-minister-hails-historic-year-in-us-ties",
+      "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-29",
+    "story_key": "us-arizona-sb1683-foreign-adversary-notification-2027",
+    "headline": "Watch: Arizona foreign adversary equipment notification duty from 1 January",
+    "jurisdiction": "US",
+    "what_was_said": "Watch list: under Arizona SB 1683 (approved 22 June 2026), from 1 Jan 2027 public service corporations, telecom providers, critical infrastructure owners, government agencies and others must notify the Attorney General and Corporation Commission of actual or suspected leases, licences or colocation agreements that have or may have let a foreign adversary install equipment.",
+    "sources": [
+      "https://www.azleg.gov/legtext/57leg/2R/laws/0240.htm"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-29",
+    "story_key": "au-firb-30-day-target-low-risk-applications-2027",
+    "headline": "Watch: Australia's 30-day target for low-risk FIRB applications from 1 January",
+    "jurisdiction": "AU",
+    "what_was_said": "Watch list: the government set 1 Jan 2027 as the start of a 30-day target for low-risk applications (approval within two years, clean compliance record, transparent structure, non-sensitive sector); wider reform legislation was still awaited as of June 2026.",
+    "sources": [
+      "https://www.linklaters.com/insights/blogs/foreigninvestmentlinks/2026/june/australia-firb-reforms"
+    ],
+    "deal": null
   }
 ]
