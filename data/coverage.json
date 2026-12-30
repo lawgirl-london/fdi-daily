@@ -2670,5 +2670,64 @@
       "https://www.linklaters.com/insights/blogs/foreigninvestmentlinks/2026/june/australia-firb-reforms"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-30",
+    "story_key": "hu-fdi-screening-draft-bill-narrowing-2027",
+    "headline": "Hungary publishes Act CXIV of 2026, matching the title of the FDI extension bill",
+    "jurisdiction": "HU",
+    "what_was_said": "Magyar Közlöny published Act CXIV of 2026 on 29 Dec; its title matches bill T/1123, which as submitted would extend Chapter IV of Act L of 2025 to 30 April 2027, entering into force 30 Dec per an analysis of the bill. Enacted text not read, so survival of the extension is unconfirmed.",
+    "sources": [
+      "https://magyarkozlony.hu/hivatalos-lapok/9LM8Mhin3FIjJWWRDUVj6b2c30d2bab3f/dokumentumok/70d1819d4693e4c8175b55268ccc5a7d3edf818f/letoltes",
+      "https://torvenyfigyelo.hu/magyarkozlony.php",
+      "https://jogaszvilag.hu/cegvilag/magyarorszag-meghosszabbitja-a-kulfoldi-befektetesek-ellenorzesere-vonatkozo-szabalyozas-alkalmazhatosagat/",
+      "https://www.lexology.com/library/detail.aspx?g=33162e9b-1cbf-4e4c-9c30-85696d4645b6"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-30",
+    "story_key": "us-doe-bulk-power-equipment-proposed-rule-eo-14421",
+    "headline": "DOE grid equipment proposed rule: comments due 1 March 2027",
+    "jurisdiction": "US",
+    "what_was_said": "DOE's proposed rule is listed in the Federal Register of 29 Dec with comments due 1 March 2027 (RIN 1901-AB79). Software, firmware and remote-access tools can be reviewed separately; no banned vendor or origin list; local distribution excluded. Watch list: webinar presentation requests due 20 Jan, webinar 27 Jan.",
+    "sources": [
+      "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
+      "https://www.hklaw.com/en/insights/publications/2026/12/doe-proposes-rule-to-secure-the-us-bulk-power-system"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-30",
+    "story_key": "global-us-strike-cuba-havana-port-2026-12",
+    "headline": "UN Security Council takes no action on Cuba strike",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "The Security Council met in emergency session on 29 Dec and took no action; US Ambassador Waltz defended the strike as a response to a drone threat; the UK Prime Minister said he had not seen evidence justifying it and could not support it.",
+    "sources": [
+      "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-30",
+    "story_key": "global-russia-strikes-kyiv-after-christmas-truce-2026-12",
+    "headline": "Russia and Ukraine begin prisoner exchange ahead of second holiday ceasefire",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "A prisoner exchange expected to involve about 1,400 people began on 30 Dec; a second US-brokered 48-hour holiday ceasefire was due to start that evening.",
+    "sources": [
+      "https://nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-30",
+    "story_key": "global-china-2027-tariff-adjustment-plan",
+    "headline": "China publishes 2027 tariff schedule",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "From 1 Jan 2027, 936 product lines carry provisional import rates below MFN levels, including certain advanced manufacturing components, minerals and medical products; some earlier provisional rates are withdrawn.",
+    "sources": [
+      "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule-to-support-tech-healthcare-and-industrial-modernisation/"
+    ],
+    "deal": null
   }
 ]

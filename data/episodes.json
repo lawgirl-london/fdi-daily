@@ -900,5 +900,61 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "tag": "ep-2026-12-30",
+    "title": "Hungary publishes the Act tied to its FDI extension; US grid review comment clock starts",
+    "summary": "Hungary publishes an Act whose title matches the bill extending its special screening regime, and the US Energy Department's proposed grid equipment review gets a comment deadline of 1 March.",
+    "file": "fdi-daily-2026-12-30.mp3",
+    "bytes": 1101600,
+    "duration_s": 184,
+    "published": "Wed, 30 Dec 2026 13:01:36 +0000",
+    "items": [
+      {
+        "headline": "Hungary publishes Act CXIV of 2026, matching the title of the FDI extension bill",
+        "jurisdiction": "HU",
+        "outcome": null,
+        "sources": [
+          "https://magyarkozlony.hu/hivatalos-lapok/9LM8Mhin3FIjJWWRDUVj6b2c30d2bab3f/dokumentumok/70d1819d4693e4c8175b55268ccc5a7d3edf818f/letoltes",
+          "https://torvenyfigyelo.hu/magyarkozlony.php",
+          "https://jogaszvilag.hu/cegvilag/magyarorszag-meghosszabbitja-a-kulfoldi-befektetesek-ellenorzesere-vonatkozo-szabalyozas-alkalmazhatosagat/",
+          "https://www.lexology.com/library/detail.aspx?g=33162e9b-1cbf-4e4c-9c30-85696d4645b6"
+        ]
+      },
+      {
+        "headline": "DOE grid equipment proposed rule: comments due 1 March 2027",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
+          "https://www.hklaw.com/en/insights/publications/2026/12/doe-proposes-rule-to-secure-the-us-bulk-power-system"
+        ]
+      },
+      {
+        "headline": "UN Security Council takes no action on Cuba strike",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba"
+        ]
+      },
+      {
+        "headline": "Russia and Ukraine begin prisoner exchange ahead of second holiday ceasefire",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+        ]
+      },
+      {
+        "headline": "China publishes 2027 tariff schedule",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule-to-support-tech-healthcare-and-industrial-modernisation/"
+        ]
+      }
+    ]
   }
 ]
