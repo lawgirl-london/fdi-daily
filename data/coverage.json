@@ -2729,5 +2729,65 @@
       "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule-to-support-tech-healthcare-and-industrial-modernisation/"
     ],
     "deal": null
+  },
+  {
+    "date": "2026-12-31",
+    "story_key": "us-connected-vehicle-security-act-2026",
+    "headline": "Connected Vehicle Security Act signed into law",
+    "jurisdiction": "US",
+    "what_was_said": "Signed 30 Dec 2026; bars foreign entities of concern from making or selling covered vehicles, including via JVs, with first prohibitions from 1 Jan 2027. Equity thresholds: vehicle makers over 25% to 2029 and over 20% from 2030, software and hardware suppliers over 25%; passive-holding carve-out; limited authorisations; penalty the greater of US$1.5m or five times transaction value; 15-year sunset unless extended.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+      "https://stockanalysis.com/news/chinese-car-ban-becomes-law/",
+      "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-31",
+    "story_key": "cn-counter-espionage-law-implementing-regulations-2026",
+    "headline": "China issues new Counter-Espionage Law implementing regulations",
+    "jurisdiction": "CN",
+    "what_was_said": "State Council published 46-article regulations on 30 Dec 2026, effective 1 Feb 2027, replacing the 2017 rules; non-espionage security offences extend to networks, data, AI and drones; Reuters reports logistics, telecom and internet firms must give data and technical help.",
+    "sources": [
+      "https://english.news.cn/20261230/b2b36e6ae7214fcb97d62c8e8b8a724e/c.html",
+      "https://www.wealthadviser.co/china-sets-comprehensive-rules-to-implement-counter-espionage-law",
+      "https://newzino.com/story/china-sets-out-sweeping-rules-to-enforce-counter-espionage-law-359049"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-31",
+    "story_key": "global-us-section-232-refined-copper-tariff-2026-12",
+    "headline": "US imposes Section 232 tariff on refined copper",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "15% on refined copper and certain alloys from 1 Jan 2027, 30% from 1 Jan 2028; may be suspended or modified for countries reaching qualifying trade agreements.",
+    "sources": [
+      "https://www.nationthailand.com/news/world/40075276"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-31",
+    "story_key": "global-us-iran-renewed-strikes-deliberation-2026-12",
+    "headline": "Oil jumps as Trump reportedly weighs renewed strikes on Iran",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "NYT reports Trump is seriously weighing major strikes on Iran, with no decision made; oil prices jumped on 31 Dec; a senior Iranian official told CNN Tehran would respond with a painful regional war.",
+    "sources": [
+      "https://stockanalysis.com/news/oil-jumps-trump-weighs-iran-strikes/",
+      "https://www.timesofisrael.com/liveblog-december-31-2026/"
+    ],
+    "deal": null
+  },
+  {
+    "date": "2026-12-31",
+    "story_key": "global-china-xi-new-year-message-taiwan-2027",
+    "headline": "Xi's New Year message urges Taiwan to join reunification cause",
+    "jurisdiction": "GLOBAL",
+    "what_was_said": "In his New Year message on 31 Dec, Xi called on more people in Taiwan to join the reunification cause.",
+    "sources": [
+      "https://www.clickondetroit.com/news/world/2026/12/31/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/"
+    ],
+    "deal": null
   }
 ]

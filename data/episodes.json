@@ -956,5 +956,62 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "tag": "ep-2026-12-31",
+    "title": "Chinese vehicle ban signed into US law; China's new counter-espionage rules",
+    "summary": "The Connected Vehicle Security Act is now law, with ownership tests that reach investment structures, and China issues new implementing rules under its Counter-Espionage Law.",
+    "file": "fdi-daily-2026-12-31.mp3",
+    "bytes": 1193184,
+    "duration_s": 199,
+    "published": "Thu, 31 Dec 2026 13:18:25 +0000",
+    "items": [
+      {
+        "headline": "Connected Vehicle Security Act signed into law",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+          "https://stockanalysis.com/news/chinese-car-ban-becomes-law/",
+          "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties"
+        ]
+      },
+      {
+        "headline": "China issues new Counter-Espionage Law implementing regulations",
+        "jurisdiction": "CN",
+        "outcome": null,
+        "sources": [
+          "https://english.news.cn/20261230/b2b36e6ae7214fcb97d62c8e8b8a724e/c.html",
+          "https://www.wealthadviser.co/china-sets-comprehensive-rules-to-implement-counter-espionage-law",
+          "https://newzino.com/story/china-sets-out-sweeping-rules-to-enforce-counter-espionage-law-359049"
+        ]
+      },
+      {
+        "headline": "US imposes Section 232 tariff on refined copper",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.nationthailand.com/news/world/40075276"
+        ]
+      },
+      {
+        "headline": "Oil jumps as Trump reportedly weighs renewed strikes on Iran",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://stockanalysis.com/news/oil-jumps-trump-weighs-iran-strikes/",
+          "https://www.timesofisrael.com/liveblog-december-31-2026/"
+        ]
+      },
+      {
+        "headline": "Xi's New Year message urges Taiwan to join reunification cause",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.clickondetroit.com/news/world/2026/12/31/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/"
+        ]
+      }
+    ]
   }
 ]
