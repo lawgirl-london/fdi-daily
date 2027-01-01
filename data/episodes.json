@@ -1,76 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "tag": "ep-2026-12-01",
-    "title": "Gumtree final order varied under the NSI Act; COINS comments close Monday",
-    "summary": "The Cabinet Office varies its National Security and Investment Act final order on 58.com's Gumtree takeover, plus the dates to watch from the 7th of December to mid-January.",
-    "file": "fdi-daily-2026-12-01.mp3",
-    "bytes": 948384,
-    "duration_s": 158,
-    "published": "Wed, 02 Dec 2026 00:14:59 +0000",
-    "items": [
-      {
-        "headline": "UK final order on 58.com's Gumtree takeover varied on 30 November",
-        "jurisdiction": "UK",
-        "outcome": "conditions",
-        "sources": [
-          "https://www.gov.uk/government/publications/acquisition-of-gumtreecom-limited-by-fe-international-limited-notices-of-final-order-and-variation",
-          "https://www.traverssmith.com/knowledge/knowledge-container/uk-national-security-and-investment-act-personal-data-in-the-spotlight-in-gumtree-deal/",
-          "https://www.mayerbrown.com/en/insights/publications/2026/10/from-classified-materials-to-classified-adverts-national-security-scrutiny-over-gumtrees-personal-data"
-        ]
-      },
-      {
-        "headline": "Watch: COINS Act proposed rule comments close 7 December; final rules due 13 March 2027",
-        "jurisdiction": "US",
-        "outcome": null,
-        "sources": [
-          "https://home.treasury.gov/system/files/206/Fact-Sheet-FAQs-COINS-Act-NPRM.pdf",
-          "https://www.pillsburylaw.com/en/news-and-insights/treasury-proposed-rule-implement-coins-act.html"
-        ]
-      },
-      {
-        "headline": "Watch: EU projects of Union interest delegated regulation in force 7 December",
-        "jurisdiction": "EU",
-        "outcome": null,
-        "sources": [
-          "https://eulawlive.com/oj-commission-delegated-regulation-expanding-list-of-projects-covered-by-eu-foreign-investment-screening-cooperation/"
-        ]
-      },
-      {
-        "headline": "Watch: Vifo Act extension to six technologies from 1 January 2027",
-        "jurisdiction": "NL",
-        "outcome": null,
-        "sources": [
-          "https://www.jonesday.com/en/insights/2026/11/dutch-fdi-screening-expands-to-six-new-technologies-on-january-1-2027"
-        ]
-      },
-      {
-        "headline": "Watch: Japan's amended FEFTA rules take effect 4 January 2027",
-        "jurisdiction": "JP",
-        "outcome": null,
-        "sources": [
-          "https://www.mof.go.jp/english/policy/international_policy/fdi/News_and_Communications/20260908210358.html"
-        ]
-      },
-      {
-        "headline": "Watch: BIS Affiliates Rule and China rare earth suspensions expire 10 January 2027",
-        "jurisdiction": "US",
-        "outcome": null,
-        "sources": [
-          "https://www.nixonpeabody.com/insights/alerts/2026/11/06/bis-formally-suspends-the-affiliates-rule-until-january-10-2027"
-        ]
-      },
-      {
-        "headline": "Watch: Polish TVN decision due around 12 January",
-        "jurisdiction": "PL",
-        "outcome": null,
-        "sources": [
-          "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
-        ]
-      }
-    ]
-  },
-  {
     "date": "2026-12-03",
     "tag": "ep-2026-12-03",
     "title": "UK final order on Airbus's Ultra Cyber deal; COINS comments close Monday",
@@ -1010,6 +939,105 @@
         "outcome": null,
         "sources": [
           "https://www.clickondetroit.com/news/world/2026/12/31/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "tag": "ep-2027-01-01",
+    "title": "Chip export control Act due to become law; Dutch Vifo expansion takes effect",
+    "summary": "A short New Year's Day briefing: what the Export Controls Modernization Act changes for exporters and deal diligence, and the expansion of Dutch mandatory screening from today.",
+    "file": "fdi-daily-2027-01-01.mp3",
+    "bytes": 1410192,
+    "duration_s": 235,
+    "published": "Fri, 01 Jan 2027 13:50:08 +0000",
+    "items": [
+      {
+        "headline": "Export Controls Modernization Act due to become law on 1 January: penalties, ten-year limitation, remote access rules",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+          "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+          "https://immigration-analytics.com/2026/12/27/chip-export-bill-law-unsigned-deemed-export/"
+        ]
+      },
+      {
+        "headline": "Dutch Vifo Act extension to six technologies in force, with no transitional arrangements",
+        "jurisdiction": "NL",
+        "outcome": null,
+        "sources": [
+          "https://www.houthoff.com/insights/news/new-phase-for-investment-screening-in-the-netherlands-broader-scope-of-fdi-act-enters-into-force-on-1-january-2027/",
+          "https://www.cliffordchance.com/insights/resources/blogs/antitrust-fdi-insights/2026/06/the-netherlands-sets-1-january-2027-for-fdi-screening-expansion-to-six-additional-technologies.html"
+        ]
+      },
+      {
+        "headline": "Australia's 30-day target for low-risk applications begins",
+        "jurisdiction": "AU",
+        "outcome": null,
+        "sources": [
+          "https://www.linklaters.com/insights/blogs/foreigninvestmentlinks/2026/june/australia-firb-reforms"
+        ]
+      },
+      {
+        "headline": "Arizona foreign adversary equipment notification duty begins",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.azleg.gov/legtext/57leg/2R/laws/0240.htm"
+        ]
+      },
+      {
+        "headline": "US raises Section 232 tariff on Canadian vehicles and core parts to 35 per cent",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+          "https://en.sedaily.com/world/2027/01/01/war-and-tariffs-flare-again-erasing-year-end-rally-trump",
+          "https://nglobenews.com/en/article/us-trump-canada-auto-tariffs-35-percent-carney-response-2026-12-31"
+        ]
+      },
+      {
+        "headline": "Iran says tankers caught fire and hit mines in the Strait of Hormuz",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guards-say-4-tankers-caught-fire-in-strait-of-hormuz/4177350",
+          "https://english.news.cn/20270101/0332be9c16144142898a5271e870d186/c.html"
+        ]
+      },
+      {
+        "headline": "Saudi-led coalition says Houthis are laying mines in the southern Red Sea",
+        "jurisdiction": "GLOBAL",
+        "outcome": null,
+        "sources": [
+          "https://en.sedaily.com/world/2027/01/01/war-and-tariffs-flare-again-erasing-year-end-rally-trump"
+        ]
+      },
+      {
+        "headline": "Watch: Japan's amended FEFTA rules take effect 4 January",
+        "jurisdiction": "JP",
+        "outcome": null,
+        "sources": [
+          "https://www.mof.go.jp/english/policy/international_policy/fdi/Related_Guidance_and_Documents/20261210112724.html"
+        ]
+      },
+      {
+        "headline": "Watch: Affiliates Rule suspension still expires 10 January",
+        "jurisdiction": "US",
+        "outcome": null,
+        "sources": [
+          "https://www.skadden.com/insights/publications/2026/11/bis-extends-suspension-of-affiliates-rule",
+          "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed"
+        ]
+      },
+      {
+        "headline": "Watch: Polish TVN decision due around 12 January",
+        "jurisdiction": "PL",
+        "outcome": null,
+        "sources": [
+          "https://en.yenisafak.com/world/poland-reviews-tvn-takeover-by-trump-linked-media-giant-skydance-3724484"
         ]
       }
     ]
